@@ -11,6 +11,12 @@ from road_risk import (
     ROOT, ProjectDataError, category_options, filter_records, load_data, load_model,
     model_metrics, predict_scenarios, risk_band, scenario_row,
 )
+from air_quality import (
+    BAND_THRESHOLDS, MODEL_FEATURES as AIR_FEATURES, TARGET as AIR_TARGET, air_quality_band,
+    feature_bounds as air_feature_bounds, feature_correlations, hourly_profile,
+    load_data as load_air_data, load_model as load_air_model, model_metrics as air_model_metrics,
+    monthly_profile, predict_air_quality,
+)
 
 st.set_page_config(page_title="Road Risk Studio", page_icon="🚦", layout="wide")
 st.markdown("""
@@ -39,10 +45,20 @@ def dashboard_model():
     return load_model()
 
 
+@st.cache_data
+def air_dashboard_data():
+    return load_air_data()
+
+
+@st.cache_resource
+def air_dashboard_model():
+    return load_air_model()
+
+
 st.markdown('<div class="studio-kicker">DEPI / AI & DATA SCIENCE</div>', unsafe_allow_html=True)
 st.title("Road Risk Studio")
 st.write("Explore historical conditions. Compare a road scenario. Explain the result.")
-st.caption("A research prototype: scores describe the dataset's risk index and are not calibrated accident probabilities.")
+st.caption("A research prototype: scores describe the dataset's risk index and are not calibrated accident probabilities. A complementary air-quality context is available in its own tab.")
 
 try:
     data = dashboard_data()
@@ -52,6 +68,15 @@ except ProjectDataError as exc:
     st.error(str(exc))
     st.info("Use the setup and recovery steps in docs/User_Manual.md.")
     st.stop()
+
+try:
+    air_data = air_dashboard_data()
+    air_bundle = air_dashboard_model()
+    air_bounds = air_feature_bounds(air_data)
+    air_error = None
+except ProjectDataError as exc:
+    air_data = air_bundle = air_bounds = None
+    air_error = str(exc)
 
 
 def reset_filters():
@@ -74,7 +99,7 @@ with st.sidebar:
     st.caption(f"{len(data):,} historical records · 2022–2025")
     st.caption("Local CSV + saved Ridge model. No live traffic feed.")
 
-overview, scenario, evaluation, guide = st.tabs(["Overview", "Scenario lab", "Model & data", "Project guide"])
+overview, air, scenario, evaluation, guide = st.tabs(["Overview", "Air quality", "Scenario lab", "Model & data", "Project guide"])
 
 with overview:
     st.header("Road conditions at a glance")
@@ -106,6 +131,77 @@ with overview:
             st.dataframe(filtered.groupby(["weather", "visibility"], observed=True).risk_score.agg(["count", "mean"]).reset_index(), hide_index=True)
             st.dataframe(filtered.drop(columns="record_date"), hide_index=True, width="stretch")
         st.download_button("Download matching records (CSV)", filtered.drop(columns="record_date").to_csv(index=False), "road_risk_records.csv", "text/csv")
+
+with air:
+    st.header("Air-quality context")
+    st.write("A complementary environmental model trained on the UCI Air Quality station series (Lisbon, 2004). It supports interpretation of conditions but does not change the road-risk features, because the two datasets do not overlap in time or place.")
+    if air_error:
+        st.error(air_error)
+        st.info("Restore Air-quality/AirQualityUCI.csv and run python scripts/train_air_quality.py, then reload.")
+    else:
+        low_threshold, high_threshold = BAND_THRESHOLDS
+        peak_hours = air_data["Hour"].isin((8, 9, 10, 17, 18, 19))
+        cols = st.columns(4)
+        cols[0].metric("Cleaned readings", f"{len(air_data):,}")
+        cols[1].metric("Mean CO(GT)", f"{air_data[AIR_TARGET].mean():.2f}")
+        cols[2].metric("Peak-hour mean CO", f"{air_data.loc[peak_hours, AIR_TARGET].mean():.2f}")
+        cols[3].metric("High-band share", f"{air_data[AIR_TARGET].ge(high_threshold).mean():.1%}")
+        st.caption(f"CO(GT) is the recorded target of the air-quality series. Bands are observed terciles (Low <{low_threshold}, Moderate {low_threshold}–<{high_threshold}, High ≥ {high_threshold}), not a regulatory air-quality index.")
+        left, right = st.columns(2)
+        with left:
+            st.subheader("Average CO by hour")
+            st.bar_chart(hourly_profile(air_data)["mean"].rename("Mean CO(GT)"), color="#1767ae", x_label="Hour of day", y_label="CO(GT)")
+        with right:
+            st.subheader("Average CO by month")
+            st.bar_chart(monthly_profile(air_data)["mean"].rename("Mean CO(GT)"), color="#218275", x_label="Month", y_label="CO(GT)")
+        st.subheader("Feature correlation with CO")
+        st.bar_chart(feature_correlations(air_data).rename("Correlation"), color="#7057a3")
+        with st.expander("Air-quality model comparison and sensor inputs"):
+            air_metrics = air_model_metrics()
+            if air_metrics.empty:
+                st.info("Run python scripts/train_air_quality.py to export the comparison.")
+            else:
+                st.dataframe(air_metrics, hide_index=True, width="stretch")
+            st.caption("Chronological 80/20 hold-out from the original notebook. Gradient Boosting is saved; the Random Forest train/test gap is a textbook overfitting warning.")
+            st.code("\n".join(AIR_FEATURES), language=None)
+        st.subheader("Estimate a CO reading")
+        st.write("Sensor readings describe a monitoring station; weather and calendar inputs come from the selected time.")
+        day_names = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+        with st.form("air_form"):
+            sensor_cols = st.columns(3)
+            sensor_values = {}
+            for index, feature in enumerate(AIR_FEATURES[:5]):
+                low, high, median = air_bounds[feature]
+                sensor_values[feature] = sensor_cols[index % 3].slider(feature, low, high, median)
+            weather_cols = st.columns(3)
+            temperature = weather_cols[0].slider("Temperature T (C)", *air_bounds["T"][:2], air_bounds["T"][2])
+            humidity = weather_cols[1].slider("Relative humidity RH (%)", *air_bounds["RH"][:2], air_bounds["RH"][2])
+            absolute_humidity = weather_cols[2].slider("Absolute humidity AH", *air_bounds["AH"][:2], air_bounds["AH"][2])
+            time_cols = st.columns(3)
+            hour = time_cols[0].slider("Hour of day", 0, 23, 8)
+            day = time_cols[1].selectbox("Day of week", range(7), format_func=lambda value: day_names[value])
+            month = time_cols[2].selectbox("Month", range(1, 13))
+            air_submitted = st.form_submit_button("Estimate CO reading", type="primary", width="stretch")
+        if air_submitted:
+            row = dict(sensor_values)
+            row.update({"T": temperature, "RH": humidity, "AH": absolute_humidity, "Hour": hour, "Day": day, "Month": month})
+            try:
+                value = float(predict_air_quality(air_bundle, [row])[0])
+                st.session_state["air_result"] = {"value": value, "inputs": row}
+            except ProjectDataError as exc:
+                logging.exception("Air-quality scoring failed")
+                st.error(str(exc))
+        air_result = st.session_state.get("air_result")
+        if air_result:
+            value = air_result["value"]
+            a1, a2, a3 = st.columns(3)
+            a1.metric("Estimated CO(GT)", f"{value:.2f}")
+            a2.metric("Display band", air_quality_band(value))
+            a3.metric("Model", type(air_bundle["model"]).__name__)
+            st.caption("A prototype estimate of the recorded pollutant. It is not a health or regulatory advisory and is separate from the road-risk index.")
+            st.download_button("Download air-quality estimate (JSON)", json.dumps(air_result, indent=2), "air_quality_scenario.json", "application/json")
+        else:
+            st.caption("Your estimate will appear here after you submit the station readings.")
 
 with scenario:
     st.header("Compare a road scenario")
@@ -169,19 +265,30 @@ with evaluation:
 - `casualties` and `accident_severity` are excluded from scoring. Cause and vehicle count remain conditional inputs.
 - Random-split evaluation does not establish performance on future dates or other cities.
 - Removing location columns does not establish geographical generalization.
+- The **Air quality** tab is a separate model on a 2004 Lisbon station series. It supports environmental context and is not a road-risk predictor.
 """)
     with st.expander("Data dictionary and model features"):
         dictionary = ROOT / "docs" / "Data_Dictionary.csv"
         if dictionary.is_file():
             st.dataframe(pd.read_csv(dictionary), hide_index=True, width="stretch")
         st.code("\n".join(bundle["feature_columns"]), language=None)
+    with st.expander("Air-quality dictionary, features and comparison"):
+        air_dictionary = ROOT / "docs" / "Data_Dictionary_Air_Quality.csv"
+        if air_dictionary.is_file():
+            st.dataframe(pd.read_csv(air_dictionary), hide_index=True, width="stretch")
+        air_metrics = air_model_metrics()
+        if not air_metrics.empty:
+            st.dataframe(air_metrics, hide_index=True, width="stretch")
+        st.caption("The air-quality module is a separate environmental model; it is not fused with the road-risk predictors.")
+        st.code("\n".join(AIR_FEATURES), language=None)
 
 with guide:
     st.header("From records to a result")
     st.markdown("""
 1. **Overview:** filter the historical records, read the charts and download the matching CSV.
-2. **Scenario lab:** choose conditions, submit the form and download the estimated index with its inputs.
-3. **Model & data:** inspect evaluation results, the feature dictionary and the prototype's limits.
+2. **Air quality:** inspect the complementary environmental series and estimate a CO reading.
+3. **Scenario lab:** choose conditions, submit the form and download the estimated index with its inputs.
+4. **Model & data:** inspect evaluation results, the feature dictionaries and the prototype's limits.
 """)
     st.subheader("Project responsibilities")
     st.write("Ziad Medhat — UI/UX, Dashboard & Presentation Lead")

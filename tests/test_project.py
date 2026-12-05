@@ -18,6 +18,10 @@ from road_risk import (
     ProjectDataError, category_options, encode_scenarios, filter_records, load_data,
     load_model, predict_scenarios, risk_band, scenario_row,
 )
+from air_quality import (
+    MODEL_FEATURES as AIR_FEATURES, air_quality_band, feature_bounds,
+    load_data as load_air_data, load_model as load_air_model, predict_air_quality,
+)
 
 
 def button(app, label):
@@ -96,6 +100,48 @@ class CoreTests(unittest.TestCase):
         self.assertEqual([risk_band(s) for s in [0, .34999, .35, .64999, .65, 1]], ["Low", "Low", "Medium", "Medium", "High", "High"])
 
 
+class AirQualityTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.data = load_air_data()
+        cls.bundle = load_air_model()
+        cls.bounds = feature_bounds(cls.data)
+
+    def row(self):
+        return {column: self.bounds[column][2] for column in AIR_FEATURES}
+
+    def test_cleaned_air_quality_table(self):
+        self.assertEqual(self.data.shape[0], 7674)
+        self.assertEqual(int(self.data[list(AIR_FEATURES)].isna().sum().sum()), 0)
+        self.assertTrue((self.data["CO(GT)"] >= 0).all())
+
+    def test_air_model_scores_within_bounds(self):
+        scores = predict_air_quality(self.bundle, [self.row()])
+        self.assertTrue(np.isfinite(scores).all())
+        self.assertTrue((scores >= 0).all())
+
+    def test_air_band_boundaries(self):
+        self.assertEqual(
+            [air_quality_band(v) for v in [0, 1.29, 1.3, 2.39, 2.4, 9]],
+            ["Low", "Low", "Moderate", "Moderate", "High", "High"],
+        )
+
+    def test_invalid_air_input_is_rejected(self):
+        row = self.row()
+        row["T"] = float("nan")
+        with self.assertRaises(ProjectDataError):
+            predict_air_quality(self.bundle, [row])
+
+    def test_missing_and_malformed_air_artifacts(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp)
+            with self.assertRaises(ProjectDataError):
+                load_air_model(path / "missing")
+            joblib.dump({"wrong": "schema"}, path / "air.joblib")
+            with self.assertRaises(ProjectDataError):
+                load_air_model(path / "air.joblib")
+
+
 class DashboardTests(unittest.TestCase):
     def start(self):
         app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=40).run()
@@ -138,6 +184,16 @@ class DashboardTests(unittest.TestCase):
             self.assertFalse(app.exception)
             self.assertTrue(any("model is missing" in e.value for e in app.error))
         st.cache_resource.clear()
+
+    def test_air_quality_tab_renders_and_scores(self):
+        app = self.start()
+        self.assertIn("Mean CO(GT)", [m.label for m in app.metric])
+        button(app, "Estimate CO reading").click().run()
+        self.assertFalse(app.exception)
+        result = app.session_state["air_result"]
+        self.assertGreaterEqual(result["value"], 0)
+        matching = [m for m in app.metric if m.label == "Estimated CO(GT)"]
+        self.assertEqual(len(matching), 1)
 
 
 if __name__ == "__main__":

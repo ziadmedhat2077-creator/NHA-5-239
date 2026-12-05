@@ -13,6 +13,7 @@ Explore historical road conditions, compare conditional scenarios and inspect mo
 | Workspace | What you can do |
 |:---|:---|
 | **Overview** | Filter 20,000 records by weather, road type and date; inspect charts and download matching rows. |
+| **Air quality** | Inspect a complementary 2004 Lisbon station series and estimate a CO reading with a separate model. |
 | **Scenario lab** | Submit road conditions, compare the resulting risk index and export the inputs with the result. |
 | **Model & data** | Review model metrics, feature definitions and interpretation limits. |
 | **Project guide** | Find setup guidance and the team's responsibilities. |
@@ -42,6 +43,8 @@ For setup and recovery steps, see the [user manual](docs/User_Manual.md).
 | **Data preparation** | Original cleaning and modeling workflow | [Cleaning notebook](clean.ipynb) / [Modeling notebook](code.ipynb) |
 | **Datasets** | Raw records and the cleaned analysis table | [Raw data](roads_dataset.csv) / [Clean data](roads_dataset_cleaned.csv) |
 | **Trained model** | Saved Ridge estimator and ordered 27-feature schema | [Model artifact](models/risk_model.joblib) |
+| **Air-quality context** | Complementary station series and its scoring module | [Source CSV](Air-quality/AirQualityUCI.csv) / [Scoring module](air_quality.py) |
+| **Air-quality model** | Saved Gradient Boosting estimator and ordered 11-feature schema | [Air-quality artifact](models/air_quality_model.joblib) |
 | **Documentation** | Requirements, design diagrams, plan and user guidance | [Technical report](docs/Project_Documentation.pdf) / [All documents](docs/) |
 | **Quality assurance** | Behavioral tests, test cases and recorded results | [Tests](tests/) / [QA report](docs/QA_Report.pdf) |
 | **Presentation** | Editable slides, infographic and demo script | [PowerPoint](presentation/Final_Presentation.pptx) / [Demo guide](presentation/Demo_Script.md) |
@@ -66,14 +69,19 @@ The same development test split was used for model selection. Performance on fut
 
 Display bands: **Low** < 0.35 / **Medium** 0.35 to < 0.65 / **High** ≥ 0.65.
 
+### Complementary air-quality model
+
+A second, independent series (**UCI Air Quality**, a 2004 Lisbon station) supports environmental context. It appears in its own dashboard tab and is **not fused** with the road-risk features, because the two datasets do not overlap in time or place. Gradient Boosting is saved on a chronological hold-out (**Test R² 0.8172**); the Random Forest train/test gap (**0.9905 / 0.7833**) is the overfitting warning that motivated the simpler selected model. See [air-quality comparison](outputs/air_quality_model_comparison.csv).
+
 ## Verify and reproduce
 
 ```powershell
 python -m unittest discover -s tests -v
 python scripts/evaluate_project.py
+python scripts/train_air_quality.py
 ```
 
-The recorded QA run passed **13 behavioral tests**. The evaluation script executes the original **20 cleaning cells** and **26 modeling cells** in a temporary directory, checks the reproduced data and saved Ridge predictions, then writes metrics and charts to [outputs](outputs/).
+The recorded QA run passed **19 behavioral tests**. The evaluation script executes the original **20 cleaning cells** and **26 modeling cells** in a temporary directory, checks the reproduced data and saved Ridge predictions, then writes metrics and charts to [outputs](outputs/). The air-quality script reproduces the notebook's cleaning and comparison, then exports the saved Gradient Boosting artifact.
 
 To retrain and export the model, run [cleaning](clean.ipynb) followed by [modeling](code.ipynb) in Jupyter from the project directory. See the [test plan](docs/Test_Plan.md) and [QA report](docs/QA_Report.md) for the verification scope.
 

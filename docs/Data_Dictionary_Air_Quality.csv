@@ -1,0 +1,16 @@
+Column,Type,Range / categories,Role,Description
+CO(GT),float,0.1-11.9 mg/m3,Target,Recorded true hourly carbon-monoxide concentration
+PT08.S1(CO),number,647-2040,Predictor,Tin-oxide CO sensor response
+PT08.S2(NMHC),number,387-2214,Predictor,Tin-oxide NMHC sensor response
+PT08.S3(NOx),number,322-2683,Predictor,Tin-oxide NOx sensor response
+PT08.S4(NO2),number,551-2775,Predictor,Tin-oxide NO2 sensor response
+PT08.S5(O3),number,221-2523,Predictor,Tin-oxide O3 sensor response
+T,float,-1.9-44.6 C,Predictor,Station temperature
+RH,float,9.2-88.7 %,Predictor,Relative humidity
+AH,float,0.185-2.18,Predictor,Absolute humidity
+Hour,integer,0-23,Derived predictor,From the recorded timestamp
+Day,integer,0-6,Derived predictor,Weekday where 0 is Monday
+Month,integer,1-12,Derived predictor,From the recorded timestamp
+Date,string,dd/mm/yyyy,Source context,Recorded date (10/03/2004 to 04/04/2005)
+Time,string,HH.MM.SS,Source context,Recorded hour of the reading
+DateTime,datetime,timestamp,Derived context,Combined Date and Time used for calendar features

@@ -1,0 +1,14 @@
+{
+  "rows": 7674,
+  "columns": 19,
+  "target_range": [
+    0.1,
+    11.9
+  ],
+  "target_terciles": [
+    1.3,
+    2.4
+  ],
+  "selected_model": "Gradient Boosting",
+  "test_r2": 0.8172222215767942
+}

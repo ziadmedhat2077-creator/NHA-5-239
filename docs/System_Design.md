@@ -1,6 +1,6 @@
 # System analysis and design
 
-Owner: Mahdy Adel. Current implementation baseline: app.py and road_risk.py. Mermaid files are editable diagram sources. SVG files are rendered portable views.
+Owner: Mahdy Adel. Current implementation baseline: app.py, road_risk.py and air_quality.py. Mermaid files are editable diagram sources. SVG files are rendered portable views.
 
 There is no relational database or HTTP inference API. The data model represents CSV/artifact/session structures; SQL ERD, keys and normalization are not applicable. Logical dictionaries/modules are not presented as implemented Python classes.
 
@@ -73,5 +73,7 @@ Editable source: diagrams/gantt.mmd
 ## Runtime contracts
 
 The model bundle stores model and ordered feature_columns. Dataset categories supply inference options. Outputs use the original index and local display bands. App errors map to actionable recovery guidance. Results live in session memory and exported JSON; the server does not persist user predictions.
+
+The complementary air_quality.py module mirrors those contracts for the UCI Air Quality series: it loads and cleans the station CSV, validates the saved air-quality bundle (model plus ordered 11-feature schema) and scores CO(GT) with tercile display bands. Its tab keeps a separate session result and exports its own JSON; the road artifacts and scenarios are untouched. Air-quality and road records are not joined.
 
 The DFD sources describe all output flows. SVGs are summarized views; both levels separate offline preparation from runtime use. Sequence/Activity/State views cover the submitted scenario. Component/Deployment views match a single local Python process and local files.

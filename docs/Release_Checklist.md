@@ -11,6 +11,7 @@ Local implementation and external acceptance have distinct statuses.
 | Data model/dictionary | Data_Dictionary.csv + data_model diagram | Prepared; SQL DB N/A |
 | UX/wireframes | UI_UX_Guide.md + diagrams/ui evidence | Prepared |
 | Dashboard/scenario UI | app.py / road_risk.py | QA/browser evidence recorded |
+| Air-quality module | air_quality.py, models/air_quality_model.joblib, Air quality tab | QA evidence recorded; separate from road model |
 | Test cases/evidence/bugs | Test_Plan.md, QA_Report.md, Bug_Reports.md | Attached |
 | Manual/README | User_Manual.md / README.md | Prepared |
 | Presentation/infographic | presentation/ | Prepared; owner rehearsal needed |

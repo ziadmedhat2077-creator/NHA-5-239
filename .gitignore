@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Build and delivery scratch
+.delivery-build/
+Final_Project_Delivery.zip
+Final_Project.rar
+
+# OS / editor
+.DS_Store
+Thumbs.db

@@ -1,3 +1,8 @@
+test_air_band_boundaries (test_project.AirQualityTests.test_air_band_boundaries) ... ok
+test_air_model_scores_within_bounds (test_project.AirQualityTests.test_air_model_scores_within_bounds) ... ok
+test_cleaned_air_quality_table (test_project.AirQualityTests.test_cleaned_air_quality_table) ... ok
+test_invalid_air_input_is_rejected (test_project.AirQualityTests.test_invalid_air_input_is_rejected) ... ok
+test_missing_and_malformed_air_artifacts (test_project.AirQualityTests.test_missing_and_malformed_air_artifacts) ... ok
 test_all_category_values_keep_the_correct_baseline (test_project.CoreTests.test_all_category_values_keep_the_correct_baseline) ... ok
 test_band_boundaries (test_project.CoreTests.test_band_boundaries) ... ok
 test_cleaned_data_quality (test_project.CoreTests.test_cleaned_data_quality) ... ok
@@ -7,16 +12,18 @@ test_invalid_category_and_ranges_are_rejected (test_project.CoreTests.test_inval
 test_legacy_bundle_scores_without_metadata (test_project.CoreTests.test_legacy_bundle_scores_without_metadata) ... ok
 test_missing_and_malformed_artifacts (test_project.CoreTests.test_missing_and_malformed_artifacts) ... ok
 test_single_row_encoding_matches_full_dataset (test_project.CoreTests.test_single_row_encoding_matches_full_dataset) ... ok
-test_dashboard_loads_and_filters_reset (test_project.DashboardTests.test_dashboard_loads_and_filters_reset) ... 2026-12-04 17:33:20.073 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+test_air_quality_tab_renders_and_scores (test_project.DashboardTests.test_air_quality_tab_renders_and_scores) ... 2026-12-06 00:50:42.853 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
 ok
-test_incomplete_date_range_has_an_empty_state (test_project.DashboardTests.test_incomplete_date_range_has_an_empty_state) ... 2026-12-04 17:33:25.769 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+test_dashboard_loads_and_filters_reset (test_project.DashboardTests.test_dashboard_loads_and_filters_reset) ... 2026-12-06 00:50:48.476 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
 ok
-test_startup_error_has_recovery_instructions (test_project.DashboardTests.test_startup_error_has_recovery_instructions) ... 2026-12-04 17:33:26.986 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+test_incomplete_date_range_has_an_empty_state (test_project.DashboardTests.test_incomplete_date_range_has_an_empty_state) ... 2026-12-06 00:50:50.256 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
 ok
-test_submit_returns_a_score_and_preserves_result (test_project.DashboardTests.test_submit_returns_a_score_and_preserves_result) ... 2026-12-04 17:33:27.989 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+test_startup_error_has_recovery_instructions (test_project.DashboardTests.test_startup_error_has_recovery_instructions) ... 2026-12-06 00:50:51.571 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_submit_returns_a_score_and_preserves_result (test_project.DashboardTests.test_submit_returns_a_score_and_preserves_result) ... 2026-12-06 00:50:52.649 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
 ok
 
 ----------------------------------------------------------------------
-Ran 13 tests in 12.837s
+Ran 19 tests in 15.480s
 
 OK

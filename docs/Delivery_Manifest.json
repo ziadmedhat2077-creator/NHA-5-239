@@ -10,18 +10,28 @@
   "files": [
     {
       "path": ".gitignore",
-      "bytes": 114,
-      "sha256": "995f965d69599b833bb5ea8a0e35467c2ad142e3511b888ff7d2d0c24e9fe4df"
+      "bytes": 166,
+      "sha256": "6813157076212ab5b2d3b9b93245090ca0840c71339ac6852dd9b5ee067e786e"
     },
     {
-      "path": ".streamlit/config.toml",
-      "bytes": 191,
-      "sha256": "9c4050cf1452a5e10635c920d05459ace92adb36302ece5d5179a2ef1f139c59"
+      "path": "Air-quality/AirQualityUCI.csv",
+      "bytes": 785065,
+      "sha256": "13277ae5d8581e80b7be09d47c7d3d06fe9b8e957078f2cf6e859f955e62f996"
+    },
+    {
+      "path": "Air-quality/t.ipynb",
+      "bytes": 190048,
+      "sha256": "6594d0a92d8cb1ad96f7ec730166fc5dc39d4d449637ff56bf596a0b3a5fbddf"
+    },
+    {
+      "path": "air_quality.py",
+      "bytes": 7036,
+      "sha256": "0977d44d5b8988892aeaa06ed7418afbb675118954422798ef5305aa32050431"
     },
     {
       "path": "app.py",
-      "bytes": 10578,
-      "sha256": "143f40c175312d5653da0cd8a76eca4ef9bf4874adbd1c3a828c4f84573071aa"
+      "bytes": 17078,
+      "sha256": "398fefb57246617de71b956f7c8b79e93a8428a98bbfa036a07902ca8d897fd2"
     },
     {
       "path": "clean.ipynb",
@@ -49,9 +59,14 @@
       "sha256": "468519ab1fcd9571a3bbf9bc5b976d345b4e9ab02fd36592cf51d27b125d94a9"
     },
     {
+      "path": "docs/Data_Dictionary_Air_Quality.csv",
+      "bytes": 1050,
+      "sha256": "5e63692eeba262a41d2e5ef0bf65e111290961dea961e4b1a891c861336904b3"
+    },
+    {
       "path": "docs/Data_Provenance_and_Limits.md",
-      "bytes": 1846,
-      "sha256": "8385e32a576183a6bad9bf9f75aa69dcf35209ebcd4cf36af4ec2b01d1f1c5a5"
+      "bytes": 2748,
+      "sha256": "b0d86ec3bb00c67776335e491fa0c79fb20e28770d049510f77eb36ced1204d3"
     },
     {
       "path": "docs/Data_Provenance_and_Limits.pdf",
@@ -330,8 +345,8 @@
     },
     {
       "path": "docs/Project_Documentation.md",
-      "bytes": 8357,
-      "sha256": "3d2a44e2ed69635e2a1b18318de63063a260d0594e12359fc1688f4f61407a48"
+      "bytes": 10297,
+      "sha256": "275e605dab8a10a8d87a4a9f44c9cafecf37cc053e50c2a6251521ac08d713b0"
     },
     {
       "path": "docs/Project_Documentation.pdf",
@@ -340,8 +355,8 @@
     },
     {
       "path": "docs/Project_Plan.md",
-      "bytes": 2467,
-      "sha256": "6e78884afa30f1ab434f53dd7dd5b432d1daef9cdfa9d73342f9c875269737dc"
+      "bytes": 2596,
+      "sha256": "96b44d4e4040ba6f9dd1caf8e04d35cb001d05c1294d2f8f86879c36515ab17d"
     },
     {
       "path": "docs/Project_Plan.pdf",
@@ -360,8 +375,8 @@
     },
     {
       "path": "docs/QA_Report.md",
-      "bytes": 2028,
-      "sha256": "579ab8ceb58d97bed5d4f7f9dc015c8794e642e77b8ad464853a1726898264cf"
+      "bytes": 2673,
+      "sha256": "0ca8051fbb38b3040f4182f2d381b4fd66b3fd72bf51a17527209528a9ba5896"
     },
     {
       "path": "docs/QA_Report.pdf",
@@ -370,8 +385,8 @@
     },
     {
       "path": "docs/Release_Checklist.md",
-      "bytes": 2358,
-      "sha256": "bc3da1d524b3d04e70120126a10706461098cca1a6602db7e92325994e0e6470"
+      "bytes": 2497,
+      "sha256": "ffc452f11dfed01058eacfbdefb6be8d99139c6ff5370ca2f6d8fc2783993aee"
     },
     {
       "path": "docs/Release_Checklist.pdf",
@@ -380,8 +395,8 @@
     },
     {
       "path": "docs/Requirements_Specification.md",
-      "bytes": 3117,
-      "sha256": "e41e40d989d668d658535b75e7bbeef1daabefd624858ca8b46eacd8b8687258"
+      "bytes": 3612,
+      "sha256": "766cd4564ec5932b912825e76327727f5b54b0879f006ff40ac93f3f0d0fb0fd"
     },
     {
       "path": "docs/Requirements_Specification.pdf",
@@ -390,8 +405,8 @@
     },
     {
       "path": "docs/Role_Deliverables.md",
-      "bytes": 1654,
-      "sha256": "e41dc5680ace91b63fd7cc3011ed382aa9e7b47f6088377c88e25e2c9184a95f"
+      "bytes": 1795,
+      "sha256": "ee2ba18e9dfab66cd1778c84fae1ebad4a29da52bd9df6dfbf60bf99d107cd51"
     },
     {
       "path": "docs/Role_Deliverables.pdf",
@@ -400,8 +415,8 @@
     },
     {
       "path": "docs/System_Design.md",
-      "bytes": 2496,
-      "sha256": "cf64e8069fbe3c9c88bb863deb16bc700fb8b0c41b27a085a95c78e0c5f1ee34"
+      "bytes": 2931,
+      "sha256": "32f0fda52c0d031ebfdce94a4e10c52de3eb72a80addd0cdfe027c25f6ee9e60"
     },
     {
       "path": "docs/System_Design.pdf",
@@ -410,8 +425,8 @@
     },
     {
       "path": "docs/Test_Plan.md",
-      "bytes": 2851,
-      "sha256": "81cd8fe898a9ebe2e72a5579ada736b61197e303eead62768b9949dc0ed0f289"
+      "bytes": 3335,
+      "sha256": "10b3beb1e7d1d1c3b706f9a06ee780022986f1ab0bf29e02a47aea203edf0b1c"
     },
     {
       "path": "docs/Test_Plan.pdf",
@@ -435,8 +450,8 @@
     },
     {
       "path": "docs/UI_UX_Guide.md",
-      "bytes": 2078,
-      "sha256": "c1e679add739abffc150ccc613b49c8b74ec695917dae01e06b39ae7d2932a8e"
+      "bytes": 2345,
+      "sha256": "a65fb343267fa0abbefc0e1517fd032635d89efaf2f7d5cd108bbefe33559609"
     },
     {
       "path": "docs/UI_UX_Guide.pdf",
@@ -445,8 +460,8 @@
     },
     {
       "path": "docs/User_Manual.md",
-      "bytes": 3688,
-      "sha256": "5192d15440bc0054ec3de7faca0fe68c6d5ef677721e1d6700f7d8210778b0ea"
+      "bytes": 4862,
+      "sha256": "2581c41d44052a68a60bc101f424ac3e17de6fbcdb393eff27b6346b08467cb1"
     },
     {
       "path": "docs/User_Manual.pdf",
@@ -454,9 +469,39 @@
       "sha256": "a92b4c29ff762cd47bc44cb52cb34a2f1b90654697bf55b4a019c8b26460627e"
     },
     {
+      "path": "models/air_quality_model.joblib",
+      "bytes": 142654,
+      "sha256": "440cb3a124c69717952c1f1d054cbeac4ed414fc9b8ebcf3d7e0afe195209bf7"
+    },
+    {
       "path": "models/risk_model.joblib",
       "bytes": 1996,
       "sha256": "308217ef1c90a572dd3e95ab53593c153f1d1ef029d05ab92a8145aabc6147cc"
+    },
+    {
+      "path": "outputs/air_quality_by_hour.csv",
+      "bytes": 619,
+      "sha256": "250c805c7ffd3e2570ad478ac39630e5a889abbb590c398135b7078c467bc6de"
+    },
+    {
+      "path": "outputs/air_quality_by_month.csv",
+      "bytes": 312,
+      "sha256": "cc066e53c1ba0cef8c44b56fae4846e4d564b1f0e5a18c9c6cbd2e2e01ebb4ca"
+    },
+    {
+      "path": "outputs/air_quality_correlations.csv",
+      "bytes": 325,
+      "sha256": "955fe5ae84572090d277faa291e121e3a0ba7c2d8de6f5d73373a84c7d9cb3d4"
+    },
+    {
+      "path": "outputs/air_quality_evidence.json",
+      "bytes": 210,
+      "sha256": "d237e905d0e8eeb9af6eb9b078b1b1eefb1eb092063670e3d89a4306440b5360"
+    },
+    {
+      "path": "outputs/air_quality_model_comparison.csv",
+      "bytes": 280,
+      "sha256": "9694383c5827ae71b4aa1c73e7b163ccb46a0a1b7ccc8c2fc887984aab5d86e6"
     },
     {
       "path": "outputs/browser_verification.json",
@@ -500,13 +545,13 @@
     },
     {
       "path": "outputs/presentation_verification.json",
-      "bytes": 398,
-      "sha256": "9db85eb4faf649168264c978f5f034aa2ed2c73a84938b93cbd2a133529cce95"
+      "bytes": 795,
+      "sha256": "0139385378fa8bf3b9fed0e5562522930bd3f3840971b0f167cb16da8b88ce00"
     },
     {
       "path": "outputs/qa_test_run.log",
-      "bytes": 2161,
-      "sha256": "7e2f326b8e704b37fec11336f555422147635c1170ac3026dfb4f3f5cd9a2e47"
+      "bytes": 2937,
+      "sha256": "01f878601c9fcb33d6b199eee5f756674d438f1ca9c9584cbd749b2b4427dfa2"
     },
     {
       "path": "outputs/risk_by_traffic_density.csv",
@@ -525,38 +570,68 @@
     },
     {
       "path": "presentation/BUILD.md",
-      "bytes": 1446,
-      "sha256": "ec1dd2b3a6b63df1d634688ef52f641d5cbb37b61e049d1fccb7eea185068e7c"
+      "bytes": 3751,
+      "sha256": "9bda6728bf698b5a7ad156e6bba0c8dd2a95be2d27f3b8ffceb9d736930d065a"
+    },
+    {
+      "path": "presentation/Defense_Script_AR.html",
+      "bytes": 17424,
+      "sha256": "10c3b089e93fcfa419d995c5b74d9c306c2937d91750922aa0c78ae9e2eb7813"
+    },
+    {
+      "path": "presentation/Defense_Script_AR.md",
+      "bytes": 12938,
+      "sha256": "34681bbddc80e224c6d01034ecd73ec51a08ffc1118a23bec8a4c9c935af41ea"
+    },
+    {
+      "path": "presentation/Defense_Script_AR.pdf",
+      "bytes": 180017,
+      "sha256": "8740b55e6e27cbf313f2fcb8e3d208fdccc5cf6d045cdb161866f11906f3e76b"
     },
     {
       "path": "presentation/Demo_Script.md",
-      "bytes": 2843,
-      "sha256": "1a99f00a20df5741bce5f3159eac6430b92795603b88ca0222b415cb673eca9e"
+      "bytes": 3557,
+      "sha256": "06428015e3bcd1b8207acdd45d3d725ddf9295d3db74241865a95c705e870f6e"
     },
     {
       "path": "presentation/Final_Presentation.pdf",
-      "bytes": 620274,
-      "sha256": "68e1f50786251d9c00455eef387d576d7e8eefb60a18a10020f96f16a92758b1"
+      "bytes": 891343,
+      "sha256": "a2dd3637986b8ff3a7591f9226302f57d73bba605ed29dd609334352a27dac6b"
     },
     {
       "path": "presentation/Final_Presentation.pptx",
-      "bytes": 169318,
-      "sha256": "4c9597a704c0510f9489d6cf2f5a3d90212d872b7be8ca3cb2e9491404316813"
+      "bytes": 174598,
+      "sha256": "43dc81791cc2b2bfb67e789f0909b6e2528d79722471825edb796cdd461daa0e"
     },
     {
       "path": "presentation/Project_Infographic.pdf",
-      "bytes": 147612,
-      "sha256": "acd633b7f5720bfaf5baa3067733aca5f33da827d01822f47c04323465f12918"
+      "bytes": 298363,
+      "sha256": "3780ba1caa134cd39655785ee35d9189550c88961b1cabf034022a0e9413ea78"
     },
     {
       "path": "presentation/Project_Infographic.png",
-      "bytes": 134658,
-      "sha256": "42ae6a257c4b4582cc37c5dc11892bade65c7406885786a001dad5637bc37ca0"
+      "bytes": 207737,
+      "sha256": "e3c4f79ee2c1ac3a275d5183b34c83d99febc1430fc7a18bf76f5310755fd48f"
+    },
+    {
+      "path": "presentation/Project_Infographic.pptx",
+      "bytes": 31657,
+      "sha256": "14a435d1dd030b63a2be41c92ae7801f87f1a24c2e09589fefa01e819afe80b2"
+    },
+    {
+      "path": "presentation/Technical_Appendix.pdf",
+      "bytes": 258290,
+      "sha256": "6ed6291f26296ea927e9f81dddb753c6150d1bdea000b5d9e58c8cba1adbfebf"
+    },
+    {
+      "path": "presentation/Technical_Appendix.pptx",
+      "bytes": 215713,
+      "sha256": "875ce53e34d341bff14959585ca1805b1099063f7173cc035ea6dad705395102"
     },
     {
       "path": "README.md",
-      "bytes": 5760,
-      "sha256": "9442708ff09ad0c5c7425b6f26eed304be0b84160b5c201b2cf0b8336a0f1810"
+      "bytes": 6927,
+      "sha256": "23c1440b2885ed25c64c9a96259f5fa83bac82c0a95c4ec2d8ba57779bfe45c6"
     },
     {
       "path": "requirements.txt",
@@ -579,9 +654,19 @@
       "sha256": "2625689a1fb1e587d19c71922767906f4a8eac22028f2c36c08605e3453d3387"
     },
     {
+      "path": "scripts/add_air_quality_slide.py",
+      "bytes": 5537,
+      "sha256": "4301f3d8229ec04b58535ce2b7c681563ac8dd75ac758327a8af522a700f1538"
+    },
+    {
+      "path": "scripts/build_defense_script_html.py",
+      "bytes": 2047,
+      "sha256": "005cc9461bb7f3d911f140b1a461dca0d675d6fd0db3928781720c0fd8c0cc1f"
+    },
+    {
       "path": "scripts/build_diagrams.py",
       "bytes": 17615,
-      "sha256": "07b8c908c997f49e477e2815a7993112542b3f32d5ae66cea13c1f9b8710e392"
+      "sha256": "ff8b7144ca7fd09e50dd5a5bc4096cd0534b8ac2d2eeb8407cae46cdfc58e3cd"
     },
     {
       "path": "scripts/build_documents.py",
@@ -590,13 +675,13 @@
     },
     {
       "path": "scripts/build_presentation.mjs",
-      "bytes": 17425,
-      "sha256": "fa94e36d0b0261d1157afad221cdb140a26e0a2108fdb500f3a4ab7aa39d7ccd"
+      "bytes": 19181,
+      "sha256": "5ea6c493d97f15feda31a6dfa526abed36aefe2b8daa34a3aec82dc206e96ff7"
     },
     {
       "path": "scripts/build_slide_pdf.py",
       "bytes": 1053,
-      "sha256": "61f89e25171317b1edfff97583a9c092494bd3cd7eb9d6c53cfffa7879db2728"
+      "sha256": "b0dea07a24b0995a430f81bc9138b6d166ad2b5f3fc82ba029b25c06d0767b61"
     },
     {
       "path": "scripts/evaluate_project.py",
@@ -605,8 +690,13 @@
     },
     {
       "path": "scripts/package_delivery.py",
-      "bytes": 2062,
-      "sha256": "63f4f9cab323d36405b9b5d25bf9747432540ac7e01ce7f430874194dd79c460"
+      "bytes": 2144,
+      "sha256": "e10cc3389c539619c252cb3aa4567fc443c284f20d6ff9757c55095d24812f1d"
+    },
+    {
+      "path": "scripts/rebuild_presentation_pdf.py",
+      "bytes": 4503,
+      "sha256": "71631ae5006551c7de4a81fa728401e961ced7a78329b94aa5719ba6b9836b5a"
     },
     {
       "path": "scripts/style_chart_workbooks.py",
@@ -614,9 +704,19 @@
       "sha256": "074bf4a98ea7994db9adbb096d4f41f68c5853b83ecdfdbb7c5be100699d1f07"
     },
     {
+      "path": "scripts/train_air_quality.py",
+      "bytes": 3700,
+      "sha256": "528f8d6b93dc45373888f1286f8bd36d4328a30df1f9822886277562d9629711"
+    },
+    {
+      "path": "scripts/update_infographic_air_quality.py",
+      "bytes": 2643,
+      "sha256": "1b9c756b9a9e57d4987472f537b6fca933ad2306711d3a7b088c728e8ee64397"
+    },
+    {
       "path": "tests/test_project.py",
-      "bytes": 6957,
-      "sha256": "68deee6f0804812514215845c0a98862fb8a961b8b5d5708c7273deb430151d1"
+      "bytes": 9197,
+      "sha256": "e94cc5c721bfa356dfa729da4842efe6beb9a4e04e65a4591dba80546c78731b"
     }
   ]
 }

@@ -1,12 +1,23 @@
 {
-  "slides": 12,
-  "speaker_notes_slides": 12,
-  "native_charts": 2,
-  "native_tables": 1,
-  "package_integrity": "PASS",
-  "layout_fonts_notes": "PASS",
-  "native_chart_validation": "PASS",
-  "first_party_reimport": "PASS",
-  "sha256": "9af1de8fe9c3a57e7b37cc54e2b462181c2589ec8b3c4b2a87da7c98a52c64c8",
-  "pdf_companion": "Static visual rendering; use PPTX for text/chart editing"
+  "last_finalizer_run": {
+    "slides": 12,
+    "speaker_notes_slides": 12,
+    "native_charts": 2,
+    "native_tables": 1,
+    "package_integrity": "PASS",
+    "layout_fonts_notes": "PASS",
+    "native_chart_validation": "PASS",
+    "first_party_reimport": "PASS",
+    "sha256": "9af1de8fe9c3a57e7b37cc54e2b462181c2589ec8b3c4b2a87da7c98a52c64c8"
+  },
+  "current_deck": {
+    "slides": 13,
+    "speaker_notes_slides": 13,
+    "native_charts": 2,
+    "native_tables": 2,
+    "air_quality_slide": true,
+    "extended_with": "scripts/add_air_quality_slide.py (python-pptx)",
+    "finalizer_rerun": "Pending bundled-runtime rebuild via scripts/build_presentation.mjs",
+    "pdf_companion": "Air-quality page spliced with scripts/rebuild_presentation_pdf.py; use PPTX for text/chart editing"
+  }
 }

@@ -34,4 +34,5 @@ These are assigned roles. Generated deliverables require each owner's review; th
 | Artifact/runtime mismatch | Pin tested versions; schema checks and reproduction | Ziad / Mahdy |
 | Incomplete package | Allowlisted ZIP and manifest | Mahdy / Ahmed |
 | Overstated evaluation | State random split/selection reuse; independent evaluation later | Basmala Eid |
+| Air module scope drift | Keep air quality a separate supporting model; document non-overlap with roads | Basmala Eid / Ziad |
 | External acceptance absent | Explicit pending sign-offs | Ahmed / lecturer |

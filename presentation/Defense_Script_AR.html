@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سكربت المناقشة — Road Risk Studio</title>
+<style>
+  :root { --ink:#122640; --muted:#52647a; --blue:#1767ae; --line:#dce5ef; }
+  * { box-sizing:border-box; }
+  body { font-family:"Segoe UI", Tahoma, Arial, sans-serif; color:var(--ink);
+         max-width:960px; margin:0 auto; padding:32px 28px; line-height:1.85; background:#fff; }
+  h1 { font-size:26px; border-bottom:3px solid var(--blue); padding-bottom:8px; }
+  h2 { font-size:21px; color:var(--blue); margin-top:28px; }
+  h3 { font-size:17px; margin-top:20px; }
+  h4 { font-size:15px; color:var(--muted); }
+  table { border-collapse:collapse; width:100%; margin:12px 0; font-size:14px; }
+  th,td { border:1px solid var(--line); padding:7px 10px; text-align:right; vertical-align:top; }
+  th { background:#eef3fa; }
+  blockquote { background:#f4f7fb; border-right:4px solid var(--blue); margin:14px 0; padding:12px 16px; color:var(--ink); }
+  code { background:#eef3fa; padding:1px 5px; border-radius:4px; font-family:Consolas, monospace; direction:ltr; display:inline-block; }
+  hr { border:0; border-top:1px solid var(--line); margin:22px 0; }
+  ul { padding-right:22px; }
+  strong { color:#0f1e33; }
+  @media print { body { padding:0; } h2 { break-after:avoid; } }
+</style>
+</head>
+<body>
+<h1>سكربت المناقشة — Road Risk Studio (بالعربي)</h1>
+<h3>6 أفراد · الهدف: 15 دقيقة عرض + 10–15 دقيقة أسئلة (بحد أقصى 30 دقيقة)</h3>
+<blockquote>
+<p><strong>القاعدة الذهبية:</strong> كل مرة حد يسأل &quot;الكود عمل إيه؟&quot; تقول: <em>&quot;الملحق الفني جاهز لو حضرتك عايز أشوفك السطر بالظبط&quot;</em> — و<strong>متفتحوش من نفسك</strong>. العرض 13 سلايد، والملحق احتياطي.</p>
+</blockquote>
+<hr />
+<h2>1) شرح الفكرة في 60 ثانية (أي حد في الفريق يقدر يقولها)</h2>
+<blockquote>
+<p>&quot;المشروع اسمه <strong>Road Risk Studio</strong>. عندنا <strong>20 ألف سجل لحوادث طريق</strong> فيه ظروف زي الجو والرؤية وكثافة المرور والوقت. الموديل بتاعنا بياخد الظروف دي ويرجّع <strong>مؤشر خطر من 0 لـ 1</strong> — يعني رقم يخلّينا نقارن الطرق والسيناريوهات بسهولة. المهم إن ده <strong>مؤشر للداتا مش احتمال حادثة</strong>، والفكرة إن فريق التخطيط أو السواق يقدر يشوف أي ظروف متركبة خطرها أعلى. وضيفنا كمان <strong>موديول سياق جوي (Air Quality)</strong> كداتا بيئية داعمة، بس بشكل منفصل تماماً عن مؤشر الطرق.&quot;</p>
+</blockquote>
+<hr />
+<h2>2) تقسيم السلايدات والوقت</h2>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>السلايد</th>
+  <th>المتحدث</th>
+  <th>الوقت</th>
+  <th>التركيز</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>افتتاحية</td>
+  <td><strong>أحمد</strong></td>
+  <td>30 ث</td>
+  <td>ترحيب + اسم المشروع + إنه prototype بحثي</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>الفكرة والفريق</td>
+  <td><strong>أحمد</strong></td>
+  <td>1.5 د</td>
+  <td>المشكلة، الحل، فريق من 6، إننا بنقدّر مؤشر مش احتمال</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>اللي النظام بيعمله</td>
+  <td><strong>مهدي</strong></td>
+  <td>1.5 د</td>
+  <td>حالتين الاستخدام: استكشاف + سيناريو</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>تنظيف الداتا</td>
+  <td><strong>عبدو</strong></td>
+  <td>2 د</td>
+  <td>20,000 × 24 → 16، نشيل الناقص والـ leakage</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>من الداتا للنتيجة</td>
+  <td><strong>مهدي</strong></td>
+  <td>1.5 د</td>
+  <td>مسار offline منفصل عن مسار التشغيل</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>العلاقات في الداتا</td>
+  <td><strong>سما</strong></td>
+  <td>1.5 د</td>
+  <td>الجو والرؤية مرتبطين بالمؤشر — <strong>مش سببية</strong></td>
+</tr>
+<tr>
+  <td>7</td>
+  <td>مقارنة الموديلات</td>
+  <td><strong>بسملة</strong></td>
+  <td>2 د</td>
+  <td>Ridge: R² 0.8898، ومعنى R²</td>
+</tr>
+<tr>
+  <td>8</td>
+  <td>السياق الجوي (Air Quality)</td>
+  <td><strong>سما / بسملة</strong></td>
+  <td>1.5 د</td>
+  <td>موديول داعم منفصل: 7,674 قراءة CO ومقارنة موديلات</td>
+</tr>
+<tr>
+  <td>9</td>
+  <td>الداشبورد</td>
+  <td><strong>زياد</strong></td>
+  <td>2 د</td>
+  <td>ديمو حي: فلاتر + شارت + CSV</td>
+</tr>
+<tr>
+  <td>10</td>
+  <td>تاب السياق الجوي</td>
+  <td><strong>زياد</strong></td>
+  <td>1.5 د</td>
+  <td>ديمو حي: شارتات CO + تقدير قراءة</td>
+</tr>
+<tr>
+  <td>11</td>
+  <td>السيناريو</td>
+  <td><strong>زياد</strong></td>
+  <td>2 د</td>
+  <td>ديمو حي: فورم + مؤشر + JSON</td>
+</tr>
+<tr>
+  <td>12</td>
+  <td>اختبارات الجودة</td>
+  <td><strong>مهدي</strong></td>
+  <td>1.5 د</td>
+  <td>19 اختبار + إعادة إنتاج الـ notebooks</td>
+</tr>
+<tr>
+  <td>13</td>
+  <td>اللي لسه محتاج دلائل</td>
+  <td><strong>بسملة</strong></td>
+  <td>1.5 د</td>
+  <td>حدود المشروع بصراحة (ده بيتكسب ثقة)</td>
+</tr>
+<tr>
+  <td>14</td>
+  <td>مسؤوليات الفريق</td>
+  <td><strong>أحمد</strong></td>
+  <td>1 د</td>
+  <td>كل واحد بيعمل إيه (مطلوب في DEPI)</td>
+</tr>
+<tr>
+  <td>15</td>
+  <td>التسليم والخطوات الجاية</td>
+  <td><strong>زياد</strong></td>
+  <td>1 د</td>
+  <td>الملفات + الديمو + next steps</td>
+</tr>
+</tbody>
+</table>
+<p><strong>لو الوقت ضيق:</strong> ادموا 6 و 13 (سلايد فيهم احتياطي) وخلّوا الديمو 3 دقايق.</p>
+<hr />
+<h2>3) ملاحظات لكل متحدث (كلام جاهز)</h2>
+<p><strong>أحمد (تيم ليدر):</strong> افتح بالفكرة في 60 ثانية اللي فوق. أكد إنه <strong>مشروع جماعي من 6</strong> وكل واحد هيقول دوره. قول جملة الحدود مرة واحدة من الأول: <em>&quot;المؤشر ده بيوصف الداتا، مش احتمال حادثة حقيقية.&quot;</em></p>
+<p><strong>عبدو (تنظيف الداتا):</strong> ركّز إن <strong>القرارات موثّقة ومبررة</strong>: شيلنا <code>festival</code> عشان 99.4% منها فاضي، و<code>casualties</code> عشان معروفة <strong>بعد</strong> الحادثة (leakage)، والأعمدة اللي مالهاش معنى زي <code>accident_id</code>. النتيجة: <strong>20,000 × 16</strong> من غير قيم ناقصة ولا تكرار.</p>
+<p><strong>سما (EDA + الداتا الجوية):</strong> اعرض الرسمتين: المؤشر المتوسط بيزيد في <strong>الضباب</strong> والرؤية <strong>المنخفضة</strong> وكثافة المرور العالية. قول بصراحة: <em>&quot;دي <strong>علاقات مسجّلة</strong> في الداتا، أرقامها مش دليل سببية.&quot;</em> وفي سلايد السياق الجوي: وضّح إن سلسلة الـ Air Quality (شبونة 2004) <strong>مدينة وزمن مختلفين</strong>، فمبندمجوهاش مع بيانات الطرق، لكن بنعرضها كسياق بيئي داعم.</p>
+<p><strong>بسملة (التقييم):</strong> الرقم الأساسي: <strong>Ridge → R² = 0.8898، MAE = 0.0514، RMSE = 0.0715</strong>. فسّر: <em>&quot;R² = نسبة التباين اللي الموديل فسّرها، <strong>مش دقة تصنيف</strong>.&quot;</em> واذكر بصراحة إن <strong>نفس الـ test split اتستخدم في اختيار الموديل</strong>، فمش تقييم نهائي مستقل. وضيف نقطة الـ overfitting: الـ <strong>Random Forest</strong> وصل train R² = 0.9267 بس test = 0.8859، وعلشان كده اخترنا Ridge الأبسط. ونفس الحكاية في موديول الهوا: <strong>Gradient Boosting (test R² 0.8172)</strong> اتختار بدل Random Forest اللي train بتاعه 0.9905 و test 0.7833.</p>
+<p><strong>زياد (UI/Demo):</strong> ابدأ الداشبورد: فلتر <strong>fog + urban</strong>، وري عدد السجلات والشارت وإنت بترجع للفلتر، ونزّل الـ CSV. بعدين افتح <strong>تاب Air quality</strong>: وري منحنى CO بالساعة وقدّم قراءة سنسور واحدة وري المؤشر والنطاقات (Low &lt;1.3 / Moderate &lt;2.4 / High). بعدها Scenario lab: قدّم السيناريو، غيّر الرؤية وأعد الإرسال، واشرح إن الناتج <strong>مؤشر مش احتمال</strong>. صدّر الـ JSON. <strong>لو الديمو وقع</strong>، استخدم السكرين شوتس الموجودة وقول إن دي حالة استرجاع موثّقة.</p>
+<p><strong>مهدي (تحليل + QA):</strong> اعرض إن فيه <strong>19 اختبار سلوكي</strong> (داتا، ترميز، فلاتر، سيناريو، استرجاع، + اختبارات الداتا الجوية) وإن الـ <strong>20 خلية تنظيف و26 خلية تدريب اتنفّذوا</strong> في مجلد مؤقت وأعادوا نفس النتيجة. اذكر حدود الـ UAT البشري.</p>
+<hr />
+<h2>4) الأسئلة المتوقعة + إجابات قصيرة</h2>
+<h3>أ) أسئلة على الفكرة</h3>
+<ul>
+<li><strong>إيه فكرة المشروع في سطر؟</strong> → نحلّل 20 ألف سجل حوادث ونطلع مؤشر خطر 0–1 لظروف معيّنة، للاستكشاف ومقارنة السيناريوهات.</li>
+<li><strong>ده بيتنبأ بالحادثة قبل ما تحصل؟</strong> → لا. الموديل <strong>يقدّر المؤشر المسجّل</strong> في الداتا تحت افتراضات؛ توفر <code>cause</code> و<code>vehicles</code> قبل الحادثة غير مُثبت.</li>
+<li><strong>ليه مفيش database/API/خرايط؟</strong> → النطاق المتسلّم <strong>تحليل CSV محلي + استنتاج من artifact</strong>، ومش هنختلق خدمات مش موجودة. خدمات إنتاجية تبقى عمل مستقبلي بقرار منفصل.</li>
+<li><strong>الفرق بين &quot;خطر&quot; و&quot;احتمال&quot;؟</strong> → المؤشر رقم مرتّب من الداتا للمقارنة؛ <strong>مش معايَر (calibrated)</strong> على احتمال حصول حادثة.</li>
+</ul>
+<h3>ب) أسئلة على الداتا/التنظيف</h3>
+<ul>
+<li><strong>ليه شيلتوا <code>casualties</code>؟</strong> → عشان هي ناتجة عن الحادثة (متاحة بعد الحدث)، فوجودها كـ input = <strong>leakage</strong>.</li>
+<li><strong>شيلتوا الموقع الجغرافي، يعني بتعملوا تعميم جغرافي؟</strong> → لأ، شيل الأعمدة <strong>مش دليل</strong> على التعميم؛ محتاج تقييم مستقل.</li>
+<li><strong><code>accident_severity</code> بتستخدموها؟</strong> → لأ، ممنوعة من الـ predictors لمنع التسريب.</li>
+<li><strong>إيه مصدر الداتا؟</strong> → دي من نطاق المشروع، و<strong>مصدرها/ترخيصها وطريقة بناء <code>risk_score</code> محتاجين تأكيد</strong> — ذكرها بصراحة.</li>
+</ul>
+<h3>ج) أسئلة على الموديل</h3>
+<ul>
+<li><strong>R² = 0.8898 يعني دقة 89%؟</strong> → <strong>لا</strong>. R² = نسبة التباين اللي افسّرها في الهدف على split التطوير.</li>
+<li><strong>ليه Ridge مش Random Forest؟</strong> → الأداء شبه متساوي (0.8898 مقابل 0.8859)، وRidge <strong>أبسط وأسرع وأثبت</strong>، وقللنا خطر الـ overfitting (الـ RF train كان 0.9267).</li>
+<li><strong>إيه أهم الـ features؟</strong> → زي <code>visibility_low</code> و<code>is_peak_hour</code> و<code>traffic_density</code> — اذكرها كإشارات من الداتا مش كأسباب.</li>
+<li><strong>جارّبتم على داتا جديدة/مدينة تانية؟</strong> → لأ، ده <strong>تقييم تطوير</strong> على نفس الـ split؛ التقييم الزمني/الجغرافي المستقل شغل مستقبلي.</li>
+<li><strong>إيه الـ 27 features؟</strong> → ناتجة من one-hot encoding للأعمدة الفئوية بنفس ترتيب وقت التدريب، والـ models بتحفظ الـ schema معاها.</li>
+</ul>
+<h3>د) أسئلة على السياق الجوي (Air Quality)</h3>
+<ul>
+<li><strong>إيه علاقة الهوا بمشروع الطرق؟</strong> → <strong>سياق بيئي داعم</strong> بس. السلسلة من <strong>شبونة 2004</strong> ومش متقاطعة مع سجلات الطرق، فمبندمجوهاش — دورها توضيح العوامل البيئية وموديل إضافي متقيّم.</li>
+<li><strong>ليه مضفتوهاش كـ features على موديل الطرق؟</strong> → لأن الربط بينهم هيكون <strong>افتراضي وغير مُثبت</strong> (مدينة وزمن مختلفين)، وحنا مش بنختلق دمج مش موجود في الداتا.</li>
+<li><strong>هي بتقلل الـ overfitting؟</strong> → الموديول نفسه بيعرض نفس الدرس: الـ <strong>Random Forest overfit</strong> (train 0.9905 / test 0.7833) واخترنا <strong>Gradient Boosting</strong> (0.8172). ومؤشر الطرق المنشور أصلاً Ridge وفيه فرق train/test صغير.</li>
+<li><strong>نطاقات الـ CO إيه؟</strong> → terciles من الداتا: Low &lt;1.3، Moderate 1.3–&lt;2.4، High ≥2.4؛ <strong>مش مؤشر تنظيمي ولا نصيحة صحية</strong>.</li>
+</ul>
+<h3>هـ) أسئلة على النظام/الكود</h3>
+<ul>
+<li><strong>الفورم بيشتغل إزاي؟</strong> → بنتحقق من المدخلات، نعمل one-hot، نعيد ترتيب الأعمدة لنفس الـ 27، ونتوقع ونقصّ الناتج على [0,1]. <em>(لو طلب تشوف الكود → ملحق رقم 05)</em></li>
+<li><strong>لو الـ model أو الداتا ناقصة؟</strong> → النظام بيدي رسالة استرجاع واضحة (وده متغطي باختبار)؛ وموديول الهوا بيتعامل مع غياب ملفه بنفس الطريقة.</li>
+<li><strong>قيستوا السرعة؟</strong> → نعم، <code>p95</code> للتنبؤ <strong>1.46 ms</strong> (الموديل لوحده، بدون تحميل الصفحة والترميز).</li>
+</ul>
+<h3>و) أسئلة على الحوكمة/التسليم</h3>
+<ul>
+<li><strong>إيه اللي QA أثبتته؟</strong> → توافق الـ artifacts، إعادة إنتاج الـ notebooks، صحة الترميز، الفلاتر/السيناريو/السياق الجوي/الاسترجاع، وتصدير المتصفح — <strong>القبول البشري لسه منفصل</strong>.</li>
+<li><strong>المشروع اترُفع/اتاعتمد؟</strong> → <strong>لأ</strong>، التسليم الرسمي على الريبو الرسمي بعد المراجعة.</li>
+<li><strong>إيه الحاجة اللي لو اتعملت المشروع يبقى أقوى؟</strong> → تأكيد مصدر الداتا والـ target، وتقييم مستقل، ومراجعة توفر features قبل الحادثة.</li>
+</ul>
+<hr />
+<h2>5) تكتيكات صغيرة قبل ما تدخلوا</h2>
+<ol>
+<li><strong>جملة الحدود من الأول</strong> — لو قلتها في سلايد 1، المناقش غالبًا مبيضغطش على الـ overclaim.</li>
+<li><strong>الملحق سكوت باج مش باج</strong> — ما تفتحوش غير لما حد يطلب الكود صراحة.</li>
+<li><strong>الأرقام اللي بتتكرر:</strong> 20 ألف سجل · Ridge R² 0.8898 · 27 feature · CO (Gradient Boosting R² 0.8172) · 19 اختبار. خلّوها في دماغكم.</li>
+<li><strong>الديمو:</strong> جرّبوه مرة قبل الدخول، والنزول بملف CSV/JSON بيثبت إن النظام شغّال، وورّوا تاب الهوا ولو لثانية.</li>
+<li><strong>لو مش متأكد من رقم</strong> → &quot;دي حاجة نقدر نأكدها من الملف الفلاني&quot; وأنت مرتاح، أحسن من تخمين.</li>
+</ol>
+
+</body>
+</html>
