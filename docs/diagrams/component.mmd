@@ -1,0 +1,7 @@
+flowchart LR
+ UI[app.py / Streamlit] --> Core[road_risk.py]
+ Core --> Lib[Pandas NumPy sklearn Joblib]
+ Core --> Art[Local CSV and model]
+ QA[unittest and AppTest] --> UI
+ QA --> Core
+ Scripts[Evidence and delivery scripts] --> Art

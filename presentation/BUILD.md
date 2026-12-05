@@ -1,0 +1,7 @@
+# Presentation source and rebuild notes
+
+Final_Presentation.pptx is the editable defense deck: native text, model table, two editable charts with embedded data/source notes, and notes on every slide. Final_Presentation.pdf is a static visual companion rendered from the same slides; use PPTX for text editing/search and chart changes. The infographic is 2560 x 1440 (16:9). Demo_Script.md gives speaker cues.
+
+The builder is scripts/build_presentation.mjs and uses the Codex bundled artifact-tool. It needs STUDIO_RUNTIME_MODULES, STUDIO_PRESENTATION_SKILL, STUDIO_RUNTIME_PYTHON and RUNTIME_NODE_MODULES pointing to the installed bundled runtime/skill paths. It renders candidate slides under .delivery-build, styles embedded chart workbooks, then runs the packaged finalizer (package integrity, layout/fonts, notes, native table/chart and reimport checks). It intentionally refuses to overwrite an existing finalized PowerPoint: archive the existing output outside the destination before an explicit rebuild. The source and completed editable file are both supplied.
+
+Run scripts/build_slide_pdf.py using the document build environment after slide rendering to update static PDF companions. Document builders need reportlab, Pillow, pypdf and Poppler; these are included in the Codex workspace runtime. App runtime dependencies are in root requirements.txt. Public web hosting is not needed for editing or presenting the delivered deck.

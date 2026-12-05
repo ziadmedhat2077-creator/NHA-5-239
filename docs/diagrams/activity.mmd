@@ -1,0 +1,7 @@
+flowchart TD
+ Start([Open lab]) --> Input[Choose conditions] --> Submit[Submit]
+ Submit --> Check{Valid?}
+ Check -->|No| Recover[Show recovery] --> Input
+ Check -->|Yes| Encode[Align 27 columns] --> Predict[Predict Ridge]
+ Predict --> Bound[Clip to 0-1] --> Result[Store last result]
+ Result --> Export[Offer JSON]

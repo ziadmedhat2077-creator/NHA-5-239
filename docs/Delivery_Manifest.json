@@ -1,0 +1,622 @@
+{
+  "scope": "Local verified research application and Ziad/Mahdy deliverables",
+  "excluded": [
+    ".venv",
+    ".delivery-build",
+    "Final_Project.rar",
+    "Road_Safety_Intelligence_System.ipynb",
+    "Grad-tutriol reference templates"
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 114,
+      "sha256": "995f965d69599b833bb5ea8a0e35467c2ad142e3511b888ff7d2d0c24e9fe4df"
+    },
+    {
+      "path": ".streamlit/config.toml",
+      "bytes": 191,
+      "sha256": "9c4050cf1452a5e10635c920d05459ace92adb36302ece5d5179a2ef1f139c59"
+    },
+    {
+      "path": "app.py",
+      "bytes": 10578,
+      "sha256": "143f40c175312d5653da0cd8a76eca4ef9bf4874adbd1c3a828c4f84573071aa"
+    },
+    {
+      "path": "clean.ipynb",
+      "bytes": 46173,
+      "sha256": "b52143b70942716cbe648c158a8151747ba2405ceb7ca6238152aa9764ca7c6d"
+    },
+    {
+      "path": "code.ipynb",
+      "bytes": 321707,
+      "sha256": "768c2968c6e86ec4661d753238f4d0d22cd0cf74693abd32b6fa7d751ee4c9c6"
+    },
+    {
+      "path": "docs/Bug_Reports.md",
+      "bytes": 1751,
+      "sha256": "63a08752da284e60b1188327bee8412bc24131875cf9c53f46eb11ec920edcf3"
+    },
+    {
+      "path": "docs/Bug_Reports.pdf",
+      "bytes": 43407,
+      "sha256": "3f0c4713372f33aab29777ab638de51796392a3fe4f13686bfb6cdb26e1490f3"
+    },
+    {
+      "path": "docs/Data_Dictionary.csv",
+      "bytes": 1284,
+      "sha256": "468519ab1fcd9571a3bbf9bc5b976d345b4e9ab02fd36592cf51d27b125d94a9"
+    },
+    {
+      "path": "docs/Data_Provenance_and_Limits.md",
+      "bytes": 1846,
+      "sha256": "8385e32a576183a6bad9bf9f75aa69dcf35209ebcd4cf36af4ec2b01d1f1c5a5"
+    },
+    {
+      "path": "docs/Data_Provenance_and_Limits.pdf",
+      "bytes": 43262,
+      "sha256": "93476651ad53e04996e0db8c83ab040d813922c997ca633a095ed687a6f76c53"
+    },
+    {
+      "path": "docs/diagrams/activity.mmd",
+      "bytes": 322,
+      "sha256": "4f819b7a7acba8a3d1a45b1de74e28f6fb57a7cc047f5ac22d5099bad1b8471b"
+    },
+    {
+      "path": "docs/diagrams/activity.pdf",
+      "bytes": 42500,
+      "sha256": "afd71c85c6d3db06b95ec08cf90f65551dd63a64180a65d6f61d3e7f39c69032"
+    },
+    {
+      "path": "docs/diagrams/activity.png",
+      "bytes": 49897,
+      "sha256": "334f3102302ccabe2d99000cf7caa44aea0c20f9417c9a85e20e4501649e3f1c"
+    },
+    {
+      "path": "docs/diagrams/activity.svg",
+      "bytes": 3177,
+      "sha256": "05c09cae74d8d30fb624f5f51e46d7548d06e41b6667eeebbdce33e34fb9c8d8"
+    },
+    {
+      "path": "docs/diagrams/architecture.mmd",
+      "bytes": 266,
+      "sha256": "93eaa03772d8bd6c1e78c2ce0f0f02912c8022b48859b75f543e3cdf0278abbb"
+    },
+    {
+      "path": "docs/diagrams/architecture.pdf",
+      "bytes": 42689,
+      "sha256": "5933001baa8ac9ed10f41bbabb6ef3f08c4a7ebfa08f2a7c509008680f7809bc"
+    },
+    {
+      "path": "docs/diagrams/architecture.png",
+      "bytes": 60543,
+      "sha256": "27f209bf44d4d34598d1ca70c864e7e7242a3517c1d29248c0bc15aaac2c4d2d"
+    },
+    {
+      "path": "docs/diagrams/architecture.svg",
+      "bytes": 4629,
+      "sha256": "aefbe0cfbb01284011adb17d4b104efabfb8b3bfdd6784177925079247e65bd9"
+    },
+    {
+      "path": "docs/diagrams/class_modules.mmd",
+      "bytes": 494,
+      "sha256": "877aa9e709b60154dfba3a59e3432c45592be4d57a562091d0d6712382de18c1"
+    },
+    {
+      "path": "docs/diagrams/class_modules.pdf",
+      "bytes": 42587,
+      "sha256": "42be1fcc2e6399920100dae95d2e8e895ad2d44eb3d839640caf96f3747b7baf"
+    },
+    {
+      "path": "docs/diagrams/class_modules.png",
+      "bytes": 75272,
+      "sha256": "b3b45430deb7a83a3037ce4cb4f09fd016a56923374384d01c7429416335e022"
+    },
+    {
+      "path": "docs/diagrams/class_modules.svg",
+      "bytes": 3967,
+      "sha256": "e32d658b673f2f510d6ab24c3c9a24a3d13b01da1eaf82a6fc98d950aac22748"
+    },
+    {
+      "path": "docs/diagrams/component.mmd",
+      "bytes": 239,
+      "sha256": "f0ee5ba91003e966618f2d9135884323193760c34f3357a74e63128bd7f89fc0"
+    },
+    {
+      "path": "docs/diagrams/component.pdf",
+      "bytes": 42571,
+      "sha256": "0f4b6e9f4b6efe5d8d9c9e2a29ccd5bdbc9aa51a7f68e7920400af6c32a1be61"
+    },
+    {
+      "path": "docs/diagrams/component.png",
+      "bytes": 59512,
+      "sha256": "3c6d3421d8562a0c6746ff11dcd90b72ee2a4df5f7345f79aaa72333926b4f5d"
+    },
+    {
+      "path": "docs/diagrams/component.svg",
+      "bytes": 3969,
+      "sha256": "5f9de2c1d1ac049aeda4ac58803615991e4ea1c117ff59c5f6d7017319c0e416"
+    },
+    {
+      "path": "docs/diagrams/data_model.mmd",
+      "bytes": 554,
+      "sha256": "b919a636a05f55883ce5ebd7d190224d9195ded09e41d6f919087e6d5b2fc9a3"
+    },
+    {
+      "path": "docs/diagrams/data_model.pdf",
+      "bytes": 42628,
+      "sha256": "aa38965108010a4dd1f2f828c153feaabe10703a93481e55ba0e0209563a54a4"
+    },
+    {
+      "path": "docs/diagrams/data_model.png",
+      "bytes": 76511,
+      "sha256": "f67653382992df71c2368cb3f92aa57ba3083a704827e073ca794b3d9c1968b8"
+    },
+    {
+      "path": "docs/diagrams/data_model.svg",
+      "bytes": 4143,
+      "sha256": "c4864460a3ee21c1b016caaad70f1bf2e4ec8989b66786b9154cad2a7ed9ea4f"
+    },
+    {
+      "path": "docs/diagrams/deployment.mmd",
+      "bytes": 181,
+      "sha256": "33fb72fdeaa6662e90687cf7d32820772aabb83038651f92a75b86265c63f7dc"
+    },
+    {
+      "path": "docs/diagrams/deployment.pdf",
+      "bytes": 42123,
+      "sha256": "55c1b734cc5ba110f3d40cbc786eaa20879661bbce3e14eb04ef6825f97b2ae6"
+    },
+    {
+      "path": "docs/diagrams/deployment.png",
+      "bytes": 43391,
+      "sha256": "e0a0191545522a9b4b096e9f10aa77a274d2fd6093bcc623cc2811cd8833ecfc"
+    },
+    {
+      "path": "docs/diagrams/deployment.svg",
+      "bytes": 2278,
+      "sha256": "9dd941bb27c3874d719554ea4f0e339aa0454f7ffac4b700c3cfa433a9dcc142"
+    },
+    {
+      "path": "docs/diagrams/dfd_context.mmd",
+      "bytes": 207,
+      "sha256": "b57ef361b84eee4fadd39f4f137ba0a905f2423edd820949ce0acac2ee59504f"
+    },
+    {
+      "path": "docs/diagrams/dfd_context.pdf",
+      "bytes": 42420,
+      "sha256": "5f2631420f4704dcd2ae43e49ba0b04ffef28e270414c5054d7f4cdd135218fb"
+    },
+    {
+      "path": "docs/diagrams/dfd_context.png",
+      "bytes": 55164,
+      "sha256": "71dcbade9d1c78509ffcffd800b4191cfcae47da4cf6a361fd13197bbb6b25db"
+    },
+    {
+      "path": "docs/diagrams/dfd_context.svg",
+      "bytes": 2973,
+      "sha256": "62de306d42761316ae8309409944ae894ebc846129f73b88127dba4954fd8354"
+    },
+    {
+      "path": "docs/diagrams/dfd_level1.mmd",
+      "bytes": 365,
+      "sha256": "d7813fe0d4c9cf95628b6ac928f95fe4a8100f1a2cf973c8190d991ac7072ec5"
+    },
+    {
+      "path": "docs/diagrams/dfd_level1.pdf",
+      "bytes": 42769,
+      "sha256": "89acf1b2e5755635505a06a6a7113e02c23fd7bb7fdfe58f70dd021c775642e0"
+    },
+    {
+      "path": "docs/diagrams/dfd_level1.png",
+      "bytes": 59609,
+      "sha256": "24994ea43453d103fd32ec4ff0e70782aa7db87613baf71744d09ebd361f2e9b"
+    },
+    {
+      "path": "docs/diagrams/dfd_level1.svg",
+      "bytes": 3734,
+      "sha256": "73e12c8e7087ce4feff9edb27a36caa53ec8d8afe1bb4344efa82cc3e80aa03f"
+    },
+    {
+      "path": "docs/diagrams/gantt.mmd",
+      "bytes": 343,
+      "sha256": "2a7ad25e16f7addb00d09d0f668c063c307057297182a551545126b051f9435a"
+    },
+    {
+      "path": "docs/diagrams/gantt.pdf",
+      "bytes": 42162,
+      "sha256": "d429be8028f3ea81fe122e41a70ca3ef1fff69bb41b0ee264f25cbb9056af84f"
+    },
+    {
+      "path": "docs/diagrams/gantt.png",
+      "bytes": 40058,
+      "sha256": "1af67fb35201304fb48fe6eca63b56e237165d099afd5826b0345692f4adc1c4"
+    },
+    {
+      "path": "docs/diagrams/gantt.svg",
+      "bytes": 2134,
+      "sha256": "031cca9ee16dc263b5288a13cfe4d1437f5b084fd932f02c7ccc754afb67ccce"
+    },
+    {
+      "path": "docs/diagrams/sequence.mmd",
+      "bytes": 415,
+      "sha256": "af3263ce06c92fbe39486b8751cfefeb507e81f8365b576c0744bbc49205c7fa"
+    },
+    {
+      "path": "docs/diagrams/sequence.pdf",
+      "bytes": 42314,
+      "sha256": "59508516d1ec29f53e1a46f1e0ffcd024a24ccbdc0070952a4309d8b185add1c"
+    },
+    {
+      "path": "docs/diagrams/sequence.png",
+      "bytes": 46754,
+      "sha256": "4c7c4de042f426db493438d82755cb62744542ed4fcaae2cd8402d0c4b8e913f"
+    },
+    {
+      "path": "docs/diagrams/sequence.svg",
+      "bytes": 3088,
+      "sha256": "a8bbf1d69c2c177209102efaa18afc13e9052dd66e0804db15a8bfe6c66686b5"
+    },
+    {
+      "path": "docs/diagrams/state.mmd",
+      "bytes": 312,
+      "sha256": "023f7b0613f4b0a0125854cf1346bc97407f54377dcad19aea70af1613b3a545"
+    },
+    {
+      "path": "docs/diagrams/state.pdf",
+      "bytes": 42413,
+      "sha256": "cb90228c943a1bbd7bff1a696a794347574b90cfcacb3439d187be4de5efb133"
+    },
+    {
+      "path": "docs/diagrams/state.png",
+      "bytes": 46879,
+      "sha256": "c8bf791f581e153cbcb46b8823d57568d01b59d25681059ceb9d8a00f07553c1"
+    },
+    {
+      "path": "docs/diagrams/state.svg",
+      "bytes": 3158,
+      "sha256": "27ed681be20021e87a4e2cafde88a62dc51791f610ff0adef68df65cce3cea1c"
+    },
+    {
+      "path": "docs/diagrams/use_cases.mmd",
+      "bytes": 207,
+      "sha256": "9765cad856d32e09980b8c7d18364d762da3c46a8df39edb3ecf55e126fa95b2"
+    },
+    {
+      "path": "docs/diagrams/use_cases.pdf",
+      "bytes": 42370,
+      "sha256": "c5753e2ac45d354651f70de66fa292e4c631a5dadd89f09cecfbf894804f3c3b"
+    },
+    {
+      "path": "docs/diagrams/use_cases.png",
+      "bytes": 59337,
+      "sha256": "dea0e1c1422f921c59c6f884bc5e4b54ff3137ac197481ec4b02f42111924f46"
+    },
+    {
+      "path": "docs/diagrams/use_cases.svg",
+      "bytes": 2585,
+      "sha256": "2543e362e475a4d5d7f4bacd944ae78e3c7c1335bf0acf151553ea04856da267"
+    },
+    {
+      "path": "docs/diagrams/wireframe_desktop.pdf",
+      "bytes": 42461,
+      "sha256": "916472c0f6e7fa6c92790008962da1d68c691596c9d9491137fe794427bbe514"
+    },
+    {
+      "path": "docs/diagrams/wireframe_desktop.png",
+      "bytes": 61661,
+      "sha256": "783b52d78d1f735be517184557aa837a564c69f21869d30cc7b1a5ac6faa229c"
+    },
+    {
+      "path": "docs/diagrams/wireframe_desktop.svg",
+      "bytes": 3094,
+      "sha256": "8e85eb3e05754699ab8f1d0fcd2722357298143495a1301e97186d129e1fb367"
+    },
+    {
+      "path": "docs/diagrams/wireframe_mobile.pdf",
+      "bytes": 42108,
+      "sha256": "41a403fcbc2c82bc9c2e02a4b49ef340972e2676317df5d70110cb5f9d1adc81"
+    },
+    {
+      "path": "docs/diagrams/wireframe_mobile.png",
+      "bytes": 46133,
+      "sha256": "47b7415413feab14e0a77e83facea554c3b5d6b3abb24be6ba0ad45874552a3f"
+    },
+    {
+      "path": "docs/diagrams/wireframe_mobile.svg",
+      "bytes": 2086,
+      "sha256": "c1c7542648152f2bed9e582d987da40cbe7f27909d05a6390e10e8aab9ac742a"
+    },
+    {
+      "path": "docs/Project_Documentation.md",
+      "bytes": 8357,
+      "sha256": "3d2a44e2ed69635e2a1b18318de63063a260d0594e12359fc1688f4f61407a48"
+    },
+    {
+      "path": "docs/Project_Documentation.pdf",
+      "bytes": 49012,
+      "sha256": "fba1d5c34f7422978a38c398655ad7dc17495b9f0a447b68d46705eadffa1a5f"
+    },
+    {
+      "path": "docs/Project_Plan.md",
+      "bytes": 2467,
+      "sha256": "6e78884afa30f1ab434f53dd7dd5b432d1daef9cdfa9d73342f9c875269737dc"
+    },
+    {
+      "path": "docs/Project_Plan.pdf",
+      "bytes": 45043,
+      "sha256": "5b22d461da88c2a18ca9bea590772c7a05533f2bae6956716e8da3f17d2bade9"
+    },
+    {
+      "path": "docs/Project_Proposal.docx",
+      "bytes": 17678,
+      "sha256": "ea8f36a0fe0f96091410f8691d3775ac551e000abae73d9712e2da259b31c223"
+    },
+    {
+      "path": "docs/Project_Proposal.md",
+      "bytes": 7554,
+      "sha256": "434d400eb6c277a76caeb0d9afabb125e42302ff7b1eae0e56d7816941dcbcb5"
+    },
+    {
+      "path": "docs/QA_Report.md",
+      "bytes": 2028,
+      "sha256": "579ab8ceb58d97bed5d4f7f9dc015c8794e642e77b8ad464853a1726898264cf"
+    },
+    {
+      "path": "docs/QA_Report.pdf",
+      "bytes": 43069,
+      "sha256": "a0f84c9d9aa222c1d8fa07d195771b6cc427763cd065ffcb4e6d1f4e41bc4164"
+    },
+    {
+      "path": "docs/Release_Checklist.md",
+      "bytes": 2358,
+      "sha256": "bc3da1d524b3d04e70120126a10706461098cca1a6602db7e92325994e0e6470"
+    },
+    {
+      "path": "docs/Release_Checklist.pdf",
+      "bytes": 44552,
+      "sha256": "4ba3a63c00a7cb60e2d5993d36095dc3ed3a72ba63cae84c8eee89ed6f6c117c"
+    },
+    {
+      "path": "docs/Requirements_Specification.md",
+      "bytes": 3117,
+      "sha256": "e41e40d989d668d658535b75e7bbeef1daabefd624858ca8b46eacd8b8687258"
+    },
+    {
+      "path": "docs/Requirements_Specification.pdf",
+      "bytes": 45331,
+      "sha256": "61f4d8f2553f3a0ef09a8052faf9b4ec633d349b58b54cb10b90b4c0a373e02c"
+    },
+    {
+      "path": "docs/Role_Deliverables.md",
+      "bytes": 1654,
+      "sha256": "e41dc5680ace91b63fd7cc3011ed382aa9e7b47f6088377c88e25e2c9184a95f"
+    },
+    {
+      "path": "docs/Role_Deliverables.pdf",
+      "bytes": 43871,
+      "sha256": "041d1be3e2c7559d4f9dde4ec4847648d8dd90087b9eaa13c3a31876d176f0bb"
+    },
+    {
+      "path": "docs/System_Design.md",
+      "bytes": 2496,
+      "sha256": "cf64e8069fbe3c9c88bb863deb16bc700fb8b0c41b27a085a95c78e0c5f1ee34"
+    },
+    {
+      "path": "docs/System_Design.pdf",
+      "bytes": 844635,
+      "sha256": "41e971d6f5fd159a982932e8d15a50d56fd5317f9216a407be7c5331934538ce"
+    },
+    {
+      "path": "docs/Test_Plan.md",
+      "bytes": 2851,
+      "sha256": "81cd8fe898a9ebe2e72a5579ada736b61197e303eead62768b9949dc0ed0f289"
+    },
+    {
+      "path": "docs/Test_Plan.pdf",
+      "bytes": 45640,
+      "sha256": "09a60d74c9838ed30bbbb6f3f7cf3acf1c14414245e2c9c21ba67c9aef83fbef"
+    },
+    {
+      "path": "docs/ui/overview_desktop.jpg",
+      "bytes": 68001,
+      "sha256": "66cd0b52d5aa651ceedb3b25554b48345c42b71450aa8edfae184cafb1f78f8a"
+    },
+    {
+      "path": "docs/ui/overview_mobile.jpg",
+      "bytes": 27229,
+      "sha256": "e95fc96da236b791cc81dee5b7ff438eb4155cdd1cd7f920c281ef22c5263988"
+    },
+    {
+      "path": "docs/ui/scenario_desktop.jpg",
+      "bytes": 56951,
+      "sha256": "4776dd68d5554e801c11bc7f4abb794b74c435b9dcc9081fa664f56d9ec5e574"
+    },
+    {
+      "path": "docs/UI_UX_Guide.md",
+      "bytes": 2078,
+      "sha256": "c1e679add739abffc150ccc613b49c8b74ec695917dae01e06b39ae7d2932a8e"
+    },
+    {
+      "path": "docs/UI_UX_Guide.pdf",
+      "bytes": 43561,
+      "sha256": "67c09c50e8b180efcf82975d44511e9423fa2c8b6493a7502b401a5a34a30f72"
+    },
+    {
+      "path": "docs/User_Manual.md",
+      "bytes": 3688,
+      "sha256": "5192d15440bc0054ec3de7faca0fe68c6d5ef677721e1d6700f7d8210778b0ea"
+    },
+    {
+      "path": "docs/User_Manual.pdf",
+      "bytes": 45430,
+      "sha256": "a92b4c29ff762cd47bc44cb52cb34a2f1b90654697bf55b4a019c8b26460627e"
+    },
+    {
+      "path": "models/risk_model.joblib",
+      "bytes": 1996,
+      "sha256": "308217ef1c90a572dd3e95ab53593c153f1d1ef029d05ab92a8145aabc6147cc"
+    },
+    {
+      "path": "outputs/browser_verification.json",
+      "bytes": 696,
+      "sha256": "8f58b06f845ee3c85584dc91942c062b5e2419aa172d7c1a57c4acaf94205f47"
+    },
+    {
+      "path": "outputs/charts/ridge_actual_vs_predicted.png",
+      "bytes": 66634,
+      "sha256": "622109d56bb77b6c484571d51f4896a016b088873a884c9fad1b5a93b6ab3b94"
+    },
+    {
+      "path": "outputs/charts/risk_by_traffic_density.png",
+      "bytes": 46226,
+      "sha256": "a60d84cd080888f9b26871285d3fb86b00b1e8c7c30dcc836debbd38096ec867"
+    },
+    {
+      "path": "outputs/charts/risk_by_visibility.png",
+      "bytes": 45184,
+      "sha256": "f72e9c7a6480f548e76223581331760882ad3bb262bf741339f42d271eb8fe25"
+    },
+    {
+      "path": "outputs/charts/risk_by_weather.png",
+      "bytes": 44855,
+      "sha256": "143413d897d1fb5532d8eb977a6f9dcc41d80339807f6848ded34d5fffa71f54"
+    },
+    {
+      "path": "outputs/evaluation_evidence.json",
+      "bytes": 815,
+      "sha256": "5a9ded4b72fa3e10d0d1e9392b389d7c00359535e6608029035c49bb3d665e0a"
+    },
+    {
+      "path": "outputs/model_comparison.csv",
+      "bytes": 288,
+      "sha256": "154200195e129c6687a3f96c6409c4b4afbc585d694d72afeafb3c4b6aa6faf6"
+    },
+    {
+      "path": "outputs/notebook_execution.log",
+      "bytes": 6584,
+      "sha256": "6f08460f53c3a1dbaca5f9526c8f0f700d0c2d8fff1108ba40b34acce60d85a9"
+    },
+    {
+      "path": "outputs/presentation_verification.json",
+      "bytes": 398,
+      "sha256": "9db85eb4faf649168264c978f5f034aa2ed2c73a84938b93cbd2a133529cce95"
+    },
+    {
+      "path": "outputs/qa_test_run.log",
+      "bytes": 2161,
+      "sha256": "7e2f326b8e704b37fec11336f555422147635c1170ac3026dfb4f3f5cd9a2e47"
+    },
+    {
+      "path": "outputs/risk_by_traffic_density.csv",
+      "bytes": 120,
+      "sha256": "cf9430b7e3a6e283f2b351c69f110fe8d4ef2515c6c571c8157ea57b388521d5"
+    },
+    {
+      "path": "outputs/risk_by_visibility.csv",
+      "bytes": 115,
+      "sha256": "5b5af5a938373f4b5370fb47dedb613acb8b4d49bda2b1257b9ad437f1eb444d"
+    },
+    {
+      "path": "outputs/risk_by_weather.csv",
+      "bytes": 112,
+      "sha256": "8bd62e49a58795aacaded16402b577754d46e0f5795868efc53b42cf781b2025"
+    },
+    {
+      "path": "presentation/BUILD.md",
+      "bytes": 1446,
+      "sha256": "ec1dd2b3a6b63df1d634688ef52f641d5cbb37b61e049d1fccb7eea185068e7c"
+    },
+    {
+      "path": "presentation/Demo_Script.md",
+      "bytes": 2843,
+      "sha256": "1a99f00a20df5741bce5f3159eac6430b92795603b88ca0222b415cb673eca9e"
+    },
+    {
+      "path": "presentation/Final_Presentation.pdf",
+      "bytes": 620274,
+      "sha256": "68e1f50786251d9c00455eef387d576d7e8eefb60a18a10020f96f16a92758b1"
+    },
+    {
+      "path": "presentation/Final_Presentation.pptx",
+      "bytes": 169318,
+      "sha256": "4c9597a704c0510f9489d6cf2f5a3d90212d872b7be8ca3cb2e9491404316813"
+    },
+    {
+      "path": "presentation/Project_Infographic.pdf",
+      "bytes": 147612,
+      "sha256": "acd633b7f5720bfaf5baa3067733aca5f33da827d01822f47c04323465f12918"
+    },
+    {
+      "path": "presentation/Project_Infographic.png",
+      "bytes": 134658,
+      "sha256": "42ae6a257c4b4582cc37c5dc11892bade65c7406885786a001dad5637bc37ca0"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5760,
+      "sha256": "9442708ff09ad0c5c7425b6f26eed304be0b84160b5c201b2cf0b8336a0f1810"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 175,
+      "sha256": "24ff7005c257545e3af336230e022b6446edb660e6bdd6496edee2d610625b9d"
+    },
+    {
+      "path": "road_risk.py",
+      "bytes": 6735,
+      "sha256": "9739815537f88a88fbde0a2bfee39512db1d66f514b9525cce6aae6a747469ad"
+    },
+    {
+      "path": "roads_dataset.csv",
+      "bytes": 2715614,
+      "sha256": "877efc6693eb0b1b856b401f230b49eebc039bc8ee269e057e606ff7047e4b58"
+    },
+    {
+      "path": "roads_dataset_cleaned.csv",
+      "bytes": 1588673,
+      "sha256": "2625689a1fb1e587d19c71922767906f4a8eac22028f2c36c08605e3453d3387"
+    },
+    {
+      "path": "scripts/build_diagrams.py",
+      "bytes": 17615,
+      "sha256": "07b8c908c997f49e477e2815a7993112542b3f32d5ae66cea13c1f9b8710e392"
+    },
+    {
+      "path": "scripts/build_documents.py",
+      "bytes": 8056,
+      "sha256": "bb57dc7436769033810be8974b9051ad1141f8067d3a2c1542a0786a9be7cfdf"
+    },
+    {
+      "path": "scripts/build_presentation.mjs",
+      "bytes": 17425,
+      "sha256": "fa94e36d0b0261d1157afad221cdb140a26e0a2108fdb500f3a4ab7aa39d7ccd"
+    },
+    {
+      "path": "scripts/build_slide_pdf.py",
+      "bytes": 1053,
+      "sha256": "61f89e25171317b1edfff97583a9c092494bd3cd7eb9d6c53cfffa7879db2728"
+    },
+    {
+      "path": "scripts/evaluate_project.py",
+      "bytes": 6216,
+      "sha256": "cd6ed6929cafdeeebd1d65a01a07a7e91a3128e48551523d904341b5f4d12792"
+    },
+    {
+      "path": "scripts/package_delivery.py",
+      "bytes": 2062,
+      "sha256": "63f4f9cab323d36405b9b5d25bf9747432540ac7e01ce7f430874194dd79c460"
+    },
+    {
+      "path": "scripts/style_chart_workbooks.py",
+      "bytes": 2135,
+      "sha256": "074bf4a98ea7994db9adbb096d4f41f68c5853b83ecdfdbb7c5be100699d1f07"
+    },
+    {
+      "path": "tests/test_project.py",
+      "bytes": 6957,
+      "sha256": "68deee6f0804812514215845c0a98862fb8a961b8b5d5708c7273deb430151d1"
+    }
+  ]
+}

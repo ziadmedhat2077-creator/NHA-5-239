@@ -1,0 +1,26 @@
+classDiagram
+ class CleanRecord {
+  +string date
+  +int hour
+  +float risk_score
+ }
+ class FeatureVector {
+  +float[] values
+ }
+ class ModelBundle {
+  +Ridge model
+  +string[] feature_columns
+ }
+ class ScenarioInput {
+  +date calendar_date
+  +dict conditions
+ }
+ class ScenarioResult {
+  +float score
+  +dict inputs
+  +string date
+ }
+ CleanRecord --> FeatureVector : training encoding
+ ScenarioInput --> FeatureVector : inference encoding
+ FeatureVector --> ModelBundle : predict
+ ModelBundle --> ScenarioResult : bounded index

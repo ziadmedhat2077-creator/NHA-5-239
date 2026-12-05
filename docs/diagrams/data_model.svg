@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" width="1200" height="650" role="img" aria-label="Tabular and artifact data model">
+<rect width="1200" height="650" fill="#fff"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#52647a"/></marker></defs>
+<text x="40" y="48" font-family="Arial" font-size="26" font-weight="bold" fill="#122640">Tabular and artifact data model</text>
+<text x="40" y="76" font-family="Arial" font-size="14" fill="#52647a">Logical structures, not a relational database or invented persistent tables.</text>
+<path d="M360 215.0 H400.0 V215.0 H440" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="400.0" y="206.0" text-anchor="middle" font-family="Arial" font-size="12" fill="#52647a">training</text>
+<path d="M360 475.0 H400.0 V215.0 H440" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="400.0" y="336.0" text-anchor="middle" font-family="Arial" font-size="12" fill="#52647a">inference</text>
+<path d="M760 215.0 H800.0 V215.0 H840" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="800.0" y="206.0" text-anchor="middle" font-family="Arial" font-size="12" fill="#52647a">predict</text>
+<path d="M1000.0 285 V350.0 H1000.0 V415" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="1000.0" y="341.0" text-anchor="middle" font-family="Arial" font-size="12" fill="#52647a">bounded score</text>
+<rect x="40" y="145" width="320" height="140" rx="12" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="56" y="175" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Clean record (CSV row)</text>
+<text x="56" y="197" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">16 source attributes</text>
+<text x="56" y="219" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">No retained record primary key</text>
+<rect x="440" y="145" width="320" height="140" rx="12" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="456" y="175" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Feature vector (derived)</text>
+<text x="456" y="197" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">27 numeric columns</text>
+<text x="456" y="219" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Date decomposition + encoding</text>
+<rect x="840" y="145" width="320" height="140" rx="12" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="856" y="175" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Model bundle (Joblib)</text>
+<text x="856" y="197" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">model: fitted Ridge</text>
+<text x="856" y="219" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">feature_columns: ordered list</text>
+<rect x="40" y="415" width="320" height="120" rx="12" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="56" y="445" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Scenario input (transient)</text>
+<text x="56" y="467" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Valid date / conditions</text>
+<text x="56" y="489" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Cause / vehicle assumptions</text>
+<rect x="840" y="415" width="320" height="120" rx="12" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="856" y="445" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Scenario result (session)</text>
+<text x="856" y="467" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">score / inputs / date</text>
+<text x="856" y="489" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Downloaded JSON, not DB row</text>
+<text x="40" y="625" font-family="Arial" font-size="12" font-weight="normal" fill="#52647a">DEPI / Road Risk Studio / Current local architecture</text>
+</svg>

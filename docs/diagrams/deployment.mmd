@@ -1,0 +1,5 @@
+flowchart LR
+ subgraph Workstation
+  Browser[Browser] <-->|HTTP and WebSocket localhost| Python[Python Streamlit process]
+  Python --> Disk[Local disk: CSV model reports]
+ end

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" width="1200" height="650" role="img" aria-label="DFD - level 1">
+<rect width="1200" height="650" fill="#fff"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#52647a"/></marker></defs>
+<text x="40" y="48" font-family="Arial" font-size="26" font-weight="bold" fill="#122640">DFD - level 1</text>
+<text x="40" y="76" font-family="Arial" font-size="14" fill="#52647a">Named stores and processes explain the data transformations.</text>
+<path d="M235 180.0 H280.0 V180.0 H325" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M555 180.0 H602.5 V180.0 H650" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M870 180.0 H905.0 V180.0 H940" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M1050.0 220 V322.5 H1050.0 V425" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M235 465.0 H280.0 V465.0 H325" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M650 180.0 H602.5 V465.0 H555" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M235 465.0 H442.5 V465.0 H650" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M940 465.0 H905.0 V465.0 H870" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="35" y="140" width="200" height="80" rx="12" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="51" y="170" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">D1 Raw CSV</text>
+<rect x="325" y="140" width="230" height="80" rx="40.0" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="341" y="170" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">1.0 Clean records</text>
+<rect x="650" y="140" width="220" height="80" rx="12" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="666" y="170" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">D2 Clean CSV</text>
+<rect x="940" y="140" width="220" height="80" rx="40.0" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="956" y="170" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">2.0 Train models</text>
+<rect x="35" y="425" width="200" height="80" rx="12" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="51" y="455" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">User conditions / filters</text>
+<rect x="325" y="425" width="230" height="80" rx="40.0" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="341" y="455" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">3.0 Filter / aggregate</text>
+<text x="341" y="477" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Charts / CSV output</text>
+<rect x="650" y="425" width="220" height="80" rx="40.0" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="666" y="455" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">4.0 Validate / score</text>
+<text x="666" y="477" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Index / JSON output</text>
+<rect x="940" y="425" width="220" height="80" rx="12" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="956" y="455" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">D3 Model + D4 metrics</text>
+<text x="40" y="625" font-family="Arial" font-size="12" font-weight="normal" fill="#52647a">DEPI / Road Risk Studio / Current local architecture</text>
+</svg>

@@ -1,0 +1,25 @@
+classDiagram
+ class ProjectDataError {
+  <<exception>>
+ }
+ class RoadRiskModule {
+  <<module>>
+  +load_data()
+  +load_model()
+  +encode_scenarios()
+  +predict_scenarios()
+  +filter_records()
+ }
+ class Ridge {
+  +predict(X)
+ }
+ class ScenarioInput {
+  <<logical dictionary>>
+ }
+ class ScenarioResult {
+  <<session dictionary>>
+ }
+ RoadRiskModule --> ProjectDataError : raises
+ ScenarioInput --> RoadRiskModule
+ RoadRiskModule --> Ridge : calls
+ Ridge --> ScenarioResult

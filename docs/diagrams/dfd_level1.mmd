@@ -1,0 +1,9 @@
+flowchart LR
+ D1[(D1 Raw CSV)] --> P1([1 Clean]) --> D2[(D2 Clean CSV)]
+ D2 --> P2([2 Train]) --> D3[(D3 Model bundle)]
+ P2 --> D4[(D4 Metrics evidence)]
+ U[User] -->|Filters| P3([3 Filter and aggregate])
+ D2 --> P3 -->|Charts and CSV| U
+ U -->|Scenario| P4([4 Validate encode score])
+ D3 --> P4 -->|Index and JSON| U
+ D4 --> P5([5 Evaluation view]) --> U

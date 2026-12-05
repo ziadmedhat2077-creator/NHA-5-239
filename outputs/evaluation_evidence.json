@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-04",
+  "notebooks": [
+    {
+      "file": "clean.ipynb",
+      "code_cells": 20,
+      "status": "PASS",
+      "seconds": 0.247
+    },
+    {
+      "file": "code.ipynb",
+      "code_cells": 26,
+      "status": "PASS",
+      "seconds": 13.245
+    }
+  ],
+  "model_unchanged": true,
+  "cleaned_csv_reproduced": true,
+  "all_record_encoding_matches_training": true,
+  "saved_model_matches_retrained_ridge": true,
+  "inference_ms": {
+    "median": 1.1778000007325318,
+    "p95": 1.458275000368303,
+    "samples": 100,
+    "scope": "warm model.predict only; excludes browser, data loading and encoding"
+  },
+  "rows": 20000,
+  "columns": 16,
+  "null_cells": 0,
+  "duplicate_rows": 0,
+  "model_sha256": "308217ef1c90a572dd3e95ab53593c153f1d1ef029d05ab92a8145aabc6147cc"
+}

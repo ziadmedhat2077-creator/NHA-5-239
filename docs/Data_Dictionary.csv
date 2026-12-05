@@ -1,0 +1,19 @@
+Column,Type,Range / categories,Role,Description
+date,string,dd-mm-yyyy,Derived features,Scenario uses one valid date
+hour,integer,0-23,Predictor,Peak rule 8-10 and 17-19
+day_of_week,category,Monday-Sunday,Predictor,Derived from scenario date
+is_weekend,binary,"0,1",Predictor,Saturday/Sunday in dataset
+road_type,category,"highway,rural,urban",Predictor,Road category
+lanes,integer,1-6,Predictor,Lane count
+traffic_signal,binary,"0,1",Predictor,Signal absence/presence
+weather,category,"clear,fog,rain",Predictor,Weather
+visibility,category,"high,low,medium",Predictor,Visibility
+temperature,number,15-40 C,Predictor,Observed range
+traffic_density,category,"high,low,medium",Predictor,Density category
+cause,category,"distraction,drunk driving,overspeeding,poor road,weather",Conditional predictor,Assumed; prospective availability unverified
+vehicles_involved,integer,1-5,Conditional predictor,Scenario vehicles; not traffic density
+is_peak_hour,binary,"0,1",Predictor,Derived from hour
+accident_severity,category,"fatal,major,minor",Excluded from X,Descriptive outcome
+risk_score,float,observed 0.10-1.00,Target,Source definition unverified; not probability
+month,integer,1-12,Derived predictor,Derived from date
+day,integer,1-31,Derived predictor,Valid date day

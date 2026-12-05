@@ -1,0 +1,6 @@
+flowchart LR
+ U[Analyst] -->|Filters and scenarios| S([0 Road Risk Studio])
+ M[Maintainer] -->|Run and inspect| S
+ A[Supplied data and model] --> S
+ S -->|Charts index exports| U
+ S -->|QA evidence| M

@@ -1,0 +1,9 @@
+stateDiagram-v2
+ [*] --> Loading
+ Loading --> Ready: artifacts valid
+ Loading --> Recovery: artifact failure
+ Ready --> Scoring: submit
+ Scoring --> Result: valid score
+ Scoring --> Ready: validation or scoring error
+ Result --> Result: filters rerun / download
+ Result --> Scoring: submit new scenario

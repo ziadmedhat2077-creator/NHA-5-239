@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-04",
+  "url": "http://127.0.0.1:8501",
+  "overview": "PASS",
+  "scenario_submit": "PASS",
+  "csv_download": {
+    "status": "PASS",
+    "records": 20000,
+    "matches_source_rows": true
+  },
+  "json_download": {
+    "status": "PASS",
+    "score": 0.3301212663730836,
+    "input_fields": 15,
+    "date": "2025-04-15",
+    "inputs_and_bounded_score_verified": true
+  },
+  "narrow_layout": {
+    "status": "PASS",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "documentWidth": 390,
+    "width": 390,
+    "page_overflow": false
+  },
+  "browser_console_errors": [],
+  "screen_reader": "Not tested",
+  "human_uat": "Pending"
+}

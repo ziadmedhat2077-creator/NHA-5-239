@@ -1,0 +1,12 @@
+flowchart LR
+subgraph Offline
+ R[Raw CSV] --> C[clean.ipynb] --> D[Clean CSV] --> T[code.ipynb] --> M[Model bundle]
+end
+subgraph Runtime
+ B[Browser] --> A[app.py] --> S[road_risk.py]
+ S --> A
+ A --> B
+end
+ D --> S
+ M --> S
+ E[Measured metrics CSV] --> A

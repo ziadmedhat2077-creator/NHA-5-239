@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" width="1200" height="650" role="img" aria-label="Use cases">
+<rect width="1200" height="650" fill="#fff"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#52647a"/></marker></defs>
+<text x="40" y="48" font-family="Arial" font-size="26" font-weight="bold" fill="#122640">Use cases</text>
+<text x="40" y="76" font-family="Arial" font-size="14" fill="#52647a">Actors interact with the local research application.</text>
+<path d="M240 245.0 H320.0 V162.5 H400" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M240 245.0 H320.0 V307.5 H400" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M240 245.0 H320.0 V452.5 H400" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M1040.0 360 V415.0 H985.0 V470" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="40" y="200" width="200" height="90" rx="45.0" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="56" y="230" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Analyst / reviewer</text>
+<rect x="400" y="125" width="300" height="75" rx="37.5" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="416" y="155" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">UC-01 Explore / export CSV</text>
+<rect x="400" y="270" width="300" height="75" rx="37.5" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="416" y="300" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">UC-02 Score / export JSON</text>
+<rect x="400" y="415" width="300" height="75" rx="37.5" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="416" y="445" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">UC-03 Review model / limits</text>
+<rect x="930" y="270" width="220" height="90" rx="45.0" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="946" y="300" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Maintainer</text>
+<rect x="820" y="470" width="330" height="75" rx="37.5" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="836" y="500" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">UC-04 Reproduce notebooks</text>
+<text x="40" y="625" font-family="Arial" font-size="12" font-weight="normal" fill="#52647a">DEPI / Road Risk Studio / Current local architecture</text>
+</svg>

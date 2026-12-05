@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" width="1200" height="650" role="img" aria-label="Component dependencies">
+<rect width="1200" height="650" fill="#fff"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#52647a"/></marker></defs>
+<text x="40" y="48" font-family="Arial" font-size="26" font-weight="bold" fill="#122640">Component dependencies</text>
+<text x="40" y="76" font-family="Arial" font-size="14" fill="#52647a">Only the Streamlit adapter depends on the UI framework.</text>
+<path d="M270 195.0 H335.0 V195.0 H400" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="335.0" y="186.0" text-anchor="middle" font-family="Arial" font-size="12" fill="#52647a">calls</text>
+<path d="M700 195.0 H800.0 V195.0 H900" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="800.0" y="186.0" text-anchor="middle" font-family="Arial" font-size="12" fill="#52647a">uses</text>
+<path d="M700 195.0 H800.0 V475.0 H900" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="800.0" y="326.0" text-anchor="middle" font-family="Arial" font-size="12" fill="#52647a">reads</text>
+<path d="M190.0 430 V335.0 H155.0 V240" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="172.5" y="326.0" text-anchor="middle" font-family="Arial" font-size="12" fill="#52647a">exercises</text>
+<path d="M770 475.0 H835.0 V475.0 H900" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="835.0" y="466.0" text-anchor="middle" font-family="Arial" font-size="12" fill="#52647a">exports evidence</text>
+<rect x="40" y="150" width="230" height="90" rx="12" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="56" y="180" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">app.py</text>
+<text x="56" y="202" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Streamlit adapter</text>
+<rect x="400" y="150" width="300" height="90" rx="12" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="416" y="180" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">road_risk.py</text>
+<text x="416" y="202" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Load / validate / infer</text>
+<rect x="900" y="150" width="250" height="90" rx="12" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="916" y="180" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Pandas / NumPy</text>
+<text x="916" y="202" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Scikit-learn / Joblib</text>
+<rect x="40" y="430" width="300" height="90" rx="12" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="56" y="460" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">tests/test_project.py</text>
+<text x="56" y="482" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Core + AppTest journeys</text>
+<rect x="470" y="430" width="300" height="90" rx="12" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="486" y="460" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">scripts/</text>
+<text x="486" y="482" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Evidence / docs / release</text>
+<rect x="900" y="430" width="250" height="90" rx="12" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="916" y="460" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">CSV / model / metrics</text>
+<text x="916" y="482" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Local artifacts</text>
+<text x="40" y="625" font-family="Arial" font-size="12" font-weight="normal" fill="#52647a">DEPI / Road Risk Studio / Current local architecture</text>
+</svg>

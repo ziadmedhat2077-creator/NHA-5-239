@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" width="1200" height="650" role="img" aria-label="System architecture">
+<rect width="1200" height="650" fill="#fff"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#52647a"/></marker></defs>
+<text x="40" y="48" font-family="Arial" font-size="26" font-weight="bold" fill="#122640">System architecture</text>
+<text x="40" y="76" font-family="Arial" font-size="14" fill="#52647a">Offline training and local interactive use are separate paths.</text>
+<path d="M250 177.5 H295.0 V177.5 H340" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M550 177.5 H595.0 V177.5 H640" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="595.0" y="168.5" text-anchor="middle" font-family="Arial" font-size="12" fill="#52647a">Clean CSV</text>
+<path d="M850 177.5 H895.0 V177.5 H940" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M250 475.0 H295.0 V475.0 H340" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M550 475.0 H595.0 V475.0 H640" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M940 177.5 H895.0 V475.0 H850" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="895.0" y="317.25" text-anchor="middle" font-family="Arial" font-size="12" fill="#52647a">load</text>
+<path d="M940 475.0 H895.0 V475.0 H850" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="895.0" y="466.0" text-anchor="middle" font-family="Arial" font-size="12" fill="#52647a">read</text>
+<rect x="40" y="135" width="210" height="85" rx="12" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="56" y="165" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Raw CSV</text>
+<text x="56" y="187" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">20,000 x 24</text>
+<rect x="340" y="135" width="210" height="85" rx="12" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="356" y="165" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">clean.ipynb</text>
+<text x="356" y="187" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Audit and selection</text>
+<rect x="640" y="135" width="210" height="85" rx="12" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="656" y="165" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">code.ipynb</text>
+<text x="656" y="187" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">EDA / train / export</text>
+<rect x="940" y="135" width="210" height="85" rx="12" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="956" y="165" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Model artifact</text>
+<text x="956" y="187" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Ridge + 27 columns</text>
+<rect x="40" y="430" width="210" height="90" rx="12" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="56" y="460" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Browser</text>
+<text x="56" y="482" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Filters / scenario</text>
+<rect x="340" y="430" width="210" height="90" rx="12" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="356" y="460" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">app.py</text>
+<text x="356" y="482" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">UI and session state</text>
+<rect x="640" y="430" width="210" height="90" rx="12" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="656" y="460" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">road_risk.py</text>
+<text x="656" y="482" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Validate / encode / score</text>
+<rect x="940" y="430" width="210" height="90" rx="12" fill="#f4f7fb" stroke="#ccd8e6" stroke-width="1.5"/>
+<text x="956" y="460" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Clean CSV / metrics</text>
+<text x="956" y="482" font-family="Arial" font-size="15" font-weight="normal" fill="#122640">Local read-only artifacts</text>
+<text x="40" y="625" font-family="Arial" font-size="12" font-weight="normal" fill="#52647a">DEPI / Road Risk Studio / Current local architecture</text>
+</svg>
