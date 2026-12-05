@@ -6,6 +6,8 @@ import logging
 
 import pandas as pd
 import streamlit as st
+import streamlit as st
+import air_quality
 
 from road_risk import (
     ROOT, ProjectDataError, category_options, filter_records, load_data, load_model,
@@ -33,7 +35,12 @@ button:focus-visible, input:focus-visible { outline:3px solid var(--studio-accen
 @media(prefers-reduced-motion:reduce) { * { animation:none!important; transition:none!important; } }
 </style>
 """, unsafe_allow_html=True)
-
+with st.sidebar:
+    dashboard_choice = st.radio("Choose a dashboard", ["Traffic risk", "Air quality"], key="dashboard_choice")
+    st.divider()
+if dashboard_choice == "Air quality":
+    air_quality.render()
+    st.stop()
 
 @st.cache_data
 def dashboard_data():
