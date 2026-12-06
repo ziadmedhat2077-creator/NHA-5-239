@@ -1,0 +1,196 @@
+{
+  "best_model": "Logistic Regression",
+  "selection_metric": "macro F1",
+  "cleaning_summary": {
+    "rows_before_cleaning": 209306,
+    "duplicates_removed": 31,
+    "rows_after_deduplication": 209275,
+    "invalid_dates_removed": 0,
+    "unknown_target_rows_removed": 0,
+    "invalid_numeric_rows_removed": 0,
+    "out_of_range_rows_removed": 0,
+    "rows_after_cleaning": 209275,
+    "missing_values_in_model_fields_after_cleaning": 0
+  },
+  "class_distribution_percent": {
+    "NO INJURY / DRIVE AWAY": 56.077,
+    "INJURY AND / OR TOW DUE TO CRASH": 43.923
+  },
+  "train_rows": 30000,
+  "test_rows": 41855,
+  "available_training_rows": 167420,
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 0.5947676502210011,
+      "precision_macro": 0.5920479690780556,
+      "recall_macro": 0.5932102261150076,
+      "f1_macro": 0.5918246729785999,
+      "roc_auc": 0.6296496268342776,
+      "confusion_matrix": [
+        [
+          10670,
+          7714
+        ],
+        [
+          9247,
+          14224
+        ]
+      ],
+      "class_order": [
+        "INJURY AND / OR TOW DUE TO CRASH",
+        "NO INJURY / DRIVE AWAY"
+      ],
+      "classification_report": {
+        "INJURY AND / OR TOW DUE TO CRASH": {
+          "precision": 0.5357232514936988,
+          "recall": 0.5803959965187119,
+          "f1-score": 0.5571656092530222,
+          "support": 18384.0
+        },
+        "NO INJURY / DRIVE AWAY": {
+          "precision": 0.6483726866624122,
+          "recall": 0.6060244557113033,
+          "f1-score": 0.6264837367041776,
+          "support": 23471.0
+        },
+        "accuracy": 0.5947676502210011,
+        "macro avg": {
+          "precision": 0.5920479690780556,
+          "recall": 0.5932102261150076,
+          "f1-score": 0.5918246729785999,
+          "support": 41855.0
+        },
+        "weighted avg": {
+          "precision": 0.5988935989514667,
+          "recall": 0.5947676502210011,
+          "f1-score": 0.5960370886319749,
+          "support": 41855.0
+        }
+      }
+    },
+    "Random Forest": {
+      "accuracy": 0.5869310715565643,
+      "precision_macro": 0.5822627756959085,
+      "recall_macro": 0.582862913176303,
+      "f1_macro": 0.5823869828843138,
+      "roc_auc": 0.6193597762941281,
+      "confusion_matrix": [
+        [
+          10100,
+          8284
+        ],
+        [
+          9005,
+          14466
+        ]
+      ],
+      "class_order": [
+        "INJURY AND / OR TOW DUE TO CRASH",
+        "NO INJURY / DRIVE AWAY"
+      ],
+      "classification_report": {
+        "INJURY AND / OR TOW DUE TO CRASH": {
+          "precision": 0.528657419523685,
+          "recall": 0.549390774586597,
+          "f1-score": 0.5388247219184295,
+          "support": 18384.0
+        },
+        "NO INJURY / DRIVE AWAY": {
+          "precision": 0.6358681318681318,
+          "recall": 0.6163350517660091,
+          "f1-score": 0.625949243850198,
+          "support": 23471.0
+        },
+        "accuracy": 0.5869310715565643,
+        "macro avg": {
+          "precision": 0.5822627756959085,
+          "recall": 0.582862913176303,
+          "f1-score": 0.5823869828843138,
+          "support": 41855.0
+        },
+        "weighted avg": {
+          "precision": 0.5887778980671449,
+          "recall": 0.5869310715565643,
+          "f1-score": 0.5876814810693204,
+          "support": 41855.0
+        }
+      }
+    },
+    "Extra Trees": {
+      "accuracy": 0.5855692270935372,
+      "precision_macro": 0.5819241840767183,
+      "recall_macro": 0.5827922164303345,
+      "f1_macro": 0.581899961064847,
+      "roc_auc": 0.6187428258040708,
+      "confusion_matrix": [
+        [
+          10294,
+          8090
+        ],
+        [
+          9256,
+          14215
+        ]
+      ],
+      "class_order": [
+        "INJURY AND / OR TOW DUE TO CRASH",
+        "NO INJURY / DRIVE AWAY"
+      ],
+      "classification_report": {
+        "INJURY AND / OR TOW DUE TO CRASH": {
+          "precision": 0.5265473145780051,
+          "recall": 0.5599434290687555,
+          "f1-score": 0.542732113671113,
+          "support": 18384.0
+        },
+        "NO INJURY / DRIVE AWAY": {
+          "precision": 0.6373010535754315,
+          "recall": 0.6056410037919134,
+          "f1-score": 0.6210678084585809,
+          "support": 23471.0
+        },
+        "accuracy": 0.5855692270935372,
+        "macro avg": {
+          "precision": 0.5819241840767183,
+          "recall": 0.5827922164303345,
+          "f1-score": 0.581899961064847,
+          "support": 41855.0
+        },
+        "weighted avg": {
+          "precision": 0.5886546137778281,
+          "recall": 0.5855692270935372,
+          "f1-score": 0.5866603681773047,
+          "support": 41855.0
+        }
+      }
+    }
+  },
+  "features_used": [
+    "traffic_control_device",
+    "weather_condition",
+    "lighting_condition",
+    "trafficway_type",
+    "alignment",
+    "roadway_surface_cond",
+    "road_defect",
+    "intersection_related_i",
+    "crash_hour",
+    "crash_day_of_week",
+    "crash_month"
+  ],
+  "features_excluded_for_leakage_or_scope": [
+    "first_crash_type",
+    "prim_contributory_cause",
+    "damage",
+    "most_severe_injury",
+    "injuries_total",
+    "injuries_fatal",
+    "injuries_incapacitating",
+    "injuries_non_incapacitating",
+    "injuries_reported_not_evident",
+    "injuries_no_indication",
+    "num_units",
+    "crash_date"
+  ],
+  "scope_note": "Predicts crash_type conditional on an accident record; it does not predict whether an accident will happen. Location fields are not model inputs. Training records are from the supplied dataset, so removing location inputs does not guarantee generalization to other jurisdictions."
+}
